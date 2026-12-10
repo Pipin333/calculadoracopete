@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-09T17:48:29Z",
+  "timestamp": "2026-12-10T19:23:54Z",
   "categorias": {
     "cerveza": {
       "nombre": "Cerveza",
@@ -212,29 +212,18 @@
     }
   },
   "combinaciones_especiales": {},
-  "total": 221,
+  "total": 217,
   "productos": [
     {
-      "categoria": "ron",
-      "nombre": "Ron Añejo 1000cc",
-      "tienda": "Lider",
-      "precio": 10990,
+      "categoria": "cerveza",
+      "nombre": "Cerveza Kross Odissea Amber Ale 5.2° Lata 470 cc",
+      "tienda": "Jumbo",
+      "precio": 1000,
       "unidades": 1,
-      "volumenMlUnidad": 1000,
-      "gama": "normal",
-      "imagen": "https://i5.walmartimages.cl/asr/c302e7c6-3569-435f-8fb1-53debf75a071.3df9de7277af5fc318748a6665ba6851.jpeg",
+      "volumenMlUnidad": 470,
+      "gama": "sobrado",
+      "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/329242-250-250/Cerveza-Kross-Odissea-Amber-Ale-52%C2%B0-Lata-470-cc.jpg?v=638776431606500000",
       "id": 1
-    },
-    {
-      "categoria": "ron",
-      "nombre": "Elixir de Ron Añejo 700ml",
-      "tienda": "Lider",
-      "precio": 15990,
-      "unidades": 1,
-      "volumenMlUnidad": 700,
-      "gama": "normal",
-      "imagen": "https://i5.walmartimages.cl/asr/ba141904-632a-43c3-b712-87c32875db1f.62818c97554946e8bb312dcd311ef1c5.jpeg",
-      "id": 2
     },
     {
       "categoria": "cerveza",
@@ -245,6 +234,17 @@
       "volumenMlUnidad": 330,
       "gama": "normal",
       "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/676725-250-250/Pack-6-un-Cerveza-Heineken-Lager-50%C2%B0-330-cc.jpg?v=639243976556900000",
+      "id": 2
+    },
+    {
+      "categoria": "cerveza",
+      "nombre": "Pack 18 un. Cerveza Royal Guard Premium Lager 5.0° 355 cc",
+      "tienda": "Jumbo",
+      "precio": 10990,
+      "unidades": 18,
+      "volumenMlUnidad": 355,
+      "gama": "normal",
+      "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/636741-250-250/Pack-18-un-Cerveza-Royal-Guard-Premium-Lager-50%C2%B0-355-cc.jpg?v=639259741906970000",
       "id": 3
     },
     {
@@ -260,28 +260,6 @@
     },
     {
       "categoria": "cerveza",
-      "nombre": "Pack 18 un. Cerveza Royal Guard Premium Lager 5.0° 355 cc",
-      "tienda": "Jumbo",
-      "precio": 10990,
-      "unidades": 18,
-      "volumenMlUnidad": 355,
-      "gama": "normal",
-      "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/636741-250-250/Pack-18-un-Cerveza-Royal-Guard-Premium-Lager-50%C2%B0-355-cc.jpg?v=639259741906970000",
-      "id": 5
-    },
-    {
-      "categoria": "cerveza",
-      "nombre": "Cerveza Kross Odissea Amber Ale 5.2° Lata 470 cc",
-      "tienda": "Jumbo",
-      "precio": 1000,
-      "unidades": 1,
-      "volumenMlUnidad": 470,
-      "gama": "sobrado",
-      "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/329242-250-250/Cerveza-Kross-Odissea-Amber-Ale-52%C2%B0-Lata-470-cc.jpg?v=638776431606500000",
-      "id": 6
-    },
-    {
-      "categoria": "cerveza",
       "nombre": "Pack 24 un. Cerveza Stella Artois Lager 5.2° 330 cc",
       "tienda": "Jumbo",
       "precio": 13990,
@@ -289,84 +267,7 @@
       "volumenMlUnidad": 330,
       "gama": "normal",
       "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/320505-250-250/Pack-24-un-Cerveza-Stella-Artois-Lager-52%C2%B0-330-cc.jpg?v=638776420653930000",
-      "id": 7
-    },
-    {
-      "categoria": "cerveza",
-      "nombre": "Pack 18 un. Cerveza Budweiser Botellín 330 cc",
-      "tienda": "Jumbo",
-      "precio": 10990,
-      "unidades": 18,
-      "volumenMlUnidad": 330,
-      "gama": "normal",
-      "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/477586-250-250/Pack-18-un-Cerveza-Budweiser-Botellin-330-cc.jpg?v=638875819368100000",
-      "id": 8
-    },
-    {
-      "categoria": "cerveza",
-      "nombre": "Pack 6 un. Cerveza Royal Guard Golden Lager 4.5° 355 cc",
-      "tienda": "Jumbo",
-      "precio": 5290,
-      "unidades": 6,
-      "volumenMlUnidad": 355,
-      "gama": "normal",
-      "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/646178-250-250/Pack-6-un-Cerveza-Royal-Guard-Golden-Lager-45%C2%B0-355-cc.jpg?v=639152445499130000",
-      "id": 9
-    },
-    {
-      "categoria": "cerveza",
-      "nombre": "Pack 12 un. Cerveza Quilmes Lager 4.9° 354 cc",
-      "tienda": "Jumbo",
-      "precio": 6990,
-      "unidades": 12,
-      "volumenMlUnidad": 354,
-      "gama": "normal",
-      "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/319912-250-250/Pack-12-un-Cerveza-Quilmes-Lager-49%C2%B0-354-cc.jpg?v=638776418383900000",
-      "id": 10
-    },
-    {
-      "categoria": "cerveza",
-      "nombre": "Cerveza Konigsbacher Pils 4.6° 500 cc",
-      "tienda": "Jumbo",
-      "precio": 1290,
-      "unidades": 1,
-      "volumenMlUnidad": 500,
-      "gama": "normal",
-      "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/303914-250-250/Cerveza-Konigsbacher-Pils-46%C2%B0-500-cc.jpg?v=638776378372570000",
-      "id": 11
-    },
-    {
-      "categoria": "cerveza",
-      "nombre": "Cerveza Quilmes Lager 5.0° 710 cc",
-      "tienda": "Jumbo",
-      "precio": 1730,
-      "unidades": 1,
-      "volumenMlUnidad": 710,
-      "gama": "normal",
-      "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/322858-250-250/Cerveza-Quilmes-Lager-50%C2%B0-710-cc.jpg?v=638776426464830000",
-      "id": 12
-    },
-    {
-      "categoria": "cerveza",
-      "nombre": "Cerveza Duff Lager 5.0° Lata 330 cc",
-      "tienda": "Jumbo",
-      "precio": 1190,
-      "unidades": 1,
-      "volumenMlUnidad": 330,
-      "gama": "normal",
-      "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/612681-250-250/Cerveza-Duff-Lager-50%C2%B0-Lata-330-cc.jpg?v=639111775345800000",
-      "id": 13
-    },
-    {
-      "categoria": "cerveza",
-      "nombre": "Pack 6 un. Cerveza Cristal Lager 4.6° 470 cc",
-      "tienda": "Jumbo",
-      "precio": 4990,
-      "unidades": 6,
-      "volumenMlUnidad": 470,
-      "gama": "rata",
-      "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/672860-250-250/Pack-6-un-Cerveza-Cristal-Lager-46%C2%B0-470-cc.jpg?v=639237058687200000",
-      "id": 14
+      "id": 5
     },
     {
       "categoria": "cerveza",
@@ -377,7 +278,84 @@
       "volumenMlUnidad": 490,
       "gama": "normal",
       "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/319177-250-250/Cerveza-Singha-Lager-5%C2%B0-lata-490-cc.jpg?v=638776416882400000",
-      "id": 15
+      "id": 6
+    },
+    {
+      "categoria": "cerveza",
+      "nombre": "Pack 18 un. Cerveza Budweiser Botellín 330 cc",
+      "tienda": "Jumbo",
+      "precio": 10990,
+      "unidades": 18,
+      "volumenMlUnidad": 330,
+      "gama": "normal",
+      "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/477586-250-250/Pack-18-un-Cerveza-Budweiser-Botellin-330-cc.jpg?v=638875819368100000",
+      "id": 7
+    },
+    {
+      "categoria": "cerveza",
+      "nombre": "Pack 6 un. Cerveza Royal Guard Golden Lager 4.5° 355 cc",
+      "tienda": "Jumbo",
+      "precio": 5290,
+      "unidades": 6,
+      "volumenMlUnidad": 355,
+      "gama": "normal",
+      "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/646178-250-250/Pack-6-un-Cerveza-Royal-Guard-Golden-Lager-45%C2%B0-355-cc.jpg?v=639152445499130000",
+      "id": 8
+    },
+    {
+      "categoria": "cerveza",
+      "nombre": "Pack 12 un. Cerveza Quilmes Lager 4.9° 354 cc",
+      "tienda": "Jumbo",
+      "precio": 6990,
+      "unidades": 12,
+      "volumenMlUnidad": 354,
+      "gama": "normal",
+      "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/319912-250-250/Pack-12-un-Cerveza-Quilmes-Lager-49%C2%B0-354-cc.jpg?v=638776418383900000",
+      "id": 9
+    },
+    {
+      "categoria": "cerveza",
+      "nombre": "Cerveza Quilmes Lager 5.0° 710 cc",
+      "tienda": "Jumbo",
+      "precio": 1730,
+      "unidades": 1,
+      "volumenMlUnidad": 710,
+      "gama": "normal",
+      "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/322858-250-250/Cerveza-Quilmes-Lager-50%C2%B0-710-cc.jpg?v=638776426464830000",
+      "id": 10
+    },
+    {
+      "categoria": "cerveza",
+      "nombre": "Cerveza Duff Lager 5.0° Lata 330 cc",
+      "tienda": "Jumbo",
+      "precio": 952,
+      "unidades": 1,
+      "volumenMlUnidad": 330,
+      "gama": "normal",
+      "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/612681-250-250/Cerveza-Duff-Lager-50%C2%B0-Lata-330-cc.jpg?v=639111775345800000",
+      "id": 11
+    },
+    {
+      "categoria": "cerveza",
+      "nombre": "Cerveza Oettinger Weissbier 4.9° 500 cc",
+      "tienda": "Jumbo",
+      "precio": 1032,
+      "unidades": 1,
+      "volumenMlUnidad": 500,
+      "gama": "normal",
+      "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/686093-250-250/Cerveza-Oettinger-Weissbier-49%C2%B0-500-cc.jpg?v=639263794480700000",
+      "id": 12
+    },
+    {
+      "categoria": "cerveza",
+      "nombre": "Pack 6 un. Cerveza Cristal Lager 4.6° 470 cc",
+      "tienda": "Jumbo",
+      "precio": 4990,
+      "unidades": 6,
+      "volumenMlUnidad": 470,
+      "gama": "rata",
+      "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/672860-250-250/Pack-6-un-Cerveza-Cristal-Lager-46%C2%B0-470-cc.jpg?v=639237058687200000",
+      "id": 13
     },
     {
       "categoria": "cerveza",
@@ -388,18 +366,7 @@
       "volumenMlUnidad": 355,
       "gama": "normal",
       "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/648782-250-250/Pack-24-un-Cerveza-Coors-Lager-50%C2%B0-355-cc.jpg?v=639156687205170000",
-      "id": 16
-    },
-    {
-      "categoria": "cerveza",
-      "nombre": "Pack 6 un. Cerveza Báltica Dry Lager 5.8° 473 cc",
-      "tienda": "Jumbo",
-      "precio": 3450,
-      "unidades": 6,
-      "volumenMlUnidad": 473,
-      "gama": "normal",
-      "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/311794-250-250/Pack-6-un-Cerveza-Baltica-Dry-Lager-58%C2%B0-473-cc.jpg?v=638776394660670000",
-      "id": 17
+      "id": 14
     },
     {
       "categoria": "cerveza",
@@ -410,18 +377,18 @@
       "volumenMlUnidad": 350,
       "gama": "rata",
       "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/636738-250-250/Pack-12-un-Cerveza-Escudo-Lager-46%C2%B0-350-cc.jpg?v=639137766530530000",
-      "id": 18
+      "id": 15
     },
     {
       "categoria": "cerveza",
       "nombre": "Pack 24 un. Cerveza Budweiser 24.5° Lata 354 cc",
       "tienda": "Jumbo",
-      "precio": 13490,
+      "precio": 12990,
       "unidades": 24,
       "volumenMlUnidad": 354,
       "gama": "normal",
       "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/676252-250-250/Pack-24-un-Cerveza-Budweiser-245%C2%B0-Lata-354-cc.jpg?v=639240877681700000",
-      "id": 19
+      "id": 16
     },
     {
       "categoria": "cerveza",
@@ -432,7 +399,18 @@
       "volumenMlUnidad": 350,
       "gama": "normal",
       "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/576862-250-250/Pack-24-un-Cerveza-Royal-Guard-Lager-50%C2%B0-Lata-350-cc.jpg?v=639069339535570000",
-      "id": 20
+      "id": 17
+    },
+    {
+      "categoria": "cerveza",
+      "nombre": "Pack 6 un. Cerveza Báltica Dry Lager 5.8° 473 cc",
+      "tienda": "Jumbo",
+      "precio": 3450,
+      "unidades": 6,
+      "volumenMlUnidad": 473,
+      "gama": "normal",
+      "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/311794-250-250/Pack-6-un-Cerveza-Baltica-Dry-Lager-58%C2%B0-473-cc.jpg?v=638776394660670000",
+      "id": 18
     },
     {
       "categoria": "cerveza",
@@ -443,29 +421,7 @@
       "volumenMlUnidad": 473,
       "gama": "normal",
       "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/404795-250-250/Cerveza-Granizo-IRA-7%C2%B0-473-cc.jpg?v=638779826475270000",
-      "id": 21
-    },
-    {
-      "categoria": "cerveza",
-      "nombre": "Pack 6 un. Bebida Canada Dry Ginger Ale Lata 350 ml",
-      "tienda": "Jumbo",
-      "precio": 5850,
-      "unidades": 6,
-      "volumenMlUnidad": 350,
-      "gama": "normal",
-      "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/362518-250-250/Pack-bebida-Canada-Dry-lata-6-unid-350-cc-c-u-1-39369197.jpg?v=638776743429500000",
-      "id": 22
-    },
-    {
-      "categoria": "cerveza",
-      "nombre": "Pack 6 un. Cerveza Mahou 5 Estrellas Pale Lager 5.5° 250 cc",
-      "tienda": "Jumbo",
-      "precio": 5190,
-      "unidades": 6,
-      "volumenMlUnidad": 250,
-      "gama": "normal",
-      "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/317127-250-250/Pack-6-un-Cerveza-Mahou-5-Estrellas-Pale-Lager-55%C2%B0-250-cc.jpg?v=638776410826870000",
-      "id": 23
+      "id": 19
     },
     {
       "categoria": "cerveza",
@@ -476,18 +432,18 @@
       "volumenMlUnidad": 330,
       "gama": "sobrado",
       "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/675475-250-250/Pack-12-un-Cerveza-Kross-Variedades-53%C2%B0-330-cc.jpg?v=639238948570330000",
-      "id": 24
+      "id": 20
     },
     {
       "categoria": "cerveza",
-      "nombre": "Pack 4 un. Cerveza Austral Hoppy Lager Lata 470 cc",
+      "nombre": "Pack 6 un. Cerveza Mahou 5 Estrellas Pale Lager 5.5° 250 cc",
       "tienda": "Jumbo",
-      "precio": 5790,
-      "unidades": 4,
-      "volumenMlUnidad": 470,
-      "gama": "sobrado",
-      "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/661440-250-250/Pack-4-un-Cerveza-Austral-Hoppy-Lager-Lata-470-cc.jpg?v=639208436947200000",
-      "id": 25
+      "precio": 5190,
+      "unidades": 6,
+      "volumenMlUnidad": 250,
+      "gama": "normal",
+      "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/317127-250-250/Pack-6-un-Cerveza-Mahou-5-Estrellas-Pale-Lager-55%C2%B0-250-cc.jpg?v=638776410826870000",
+      "id": 21
     },
     {
       "categoria": "piscola",
@@ -498,18 +454,7 @@
       "volumenMlUnidad": 750,
       "gama": "normal",
       "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/297801-250-250/Pisco-Alto-del-Carmen-Especial-35%C2%B0-Botella-750-cc.jpg?v=638775743542930000",
-      "id": 26
-    },
-    {
-      "categoria": "piscola",
-      "nombre": "Pisco Artesanos del Cochiguaz Especial 35° 1 L",
-      "tienda": "Jumbo",
-      "precio": 4690,
-      "unidades": 1,
-      "volumenMlUnidad": 1000,
-      "gama": "normal",
-      "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/302671-250-250/Pisco-Artesanos-del-Cochiguaz-Especial-35%C2%B0-1-L.jpg?v=638776376244000000",
-      "id": 27
+      "id": 22
     },
     {
       "categoria": "piscola",
@@ -520,18 +465,29 @@
       "volumenMlUnidad": 1500,
       "gama": "normal",
       "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/312761-250-250/Pisco-Alto-del-Carmen-Especial-35%C2%B0-Botella-15-L.jpg?v=638776397515170000",
-      "id": 28
+      "id": 23
     },
     {
       "categoria": "piscola",
-      "nombre": "Pisco Artesanos del Cochiguaz Artesanal 35° 700 cc",
+      "nombre": "Pisco Artesanos del Cochiguaz Especial 35° 1 L",
       "tienda": "Jumbo",
-      "precio": 5090,
+      "precio": 4690,
+      "unidades": 1,
+      "volumenMlUnidad": 1000,
+      "gama": "normal",
+      "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/302671-250-250/Pisco-Artesanos-del-Cochiguaz-Especial-35%C2%B0-1-L.jpg?v=638776376244000000",
+      "id": 24
+    },
+    {
+      "categoria": "piscola",
+      "nombre": "Pisco Campanario 35° 700 cc",
+      "tienda": "Jumbo",
+      "precio": 4490,
       "unidades": 1,
       "volumenMlUnidad": 700,
       "gama": "normal",
-      "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/302714-250-250/Pisco-Artesanos-del-Cochiguaz-Artesanal-35%C2%B0-700-cc.jpg?v=638776376277400000",
-      "id": 29
+      "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/302764-250-250/Pisco-Campanario-35%C2%B0-700-cc.jpg?v=638776376316570000",
+      "id": 25
     },
     {
       "categoria": "combos",
@@ -542,7 +498,7 @@
       "volumenMlUnidad": 750,
       "gama": "normal",
       "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/548909-250-250/Pack-Whisky-Ballantines-Finest-40%C2%B0-750-cc---Ballantines-7-A%C3%B1os-40%C2%B0-200-cc.jpg?v=639005472598830000",
-      "id": 30
+      "id": 26
     },
     {
       "categoria": "piscola",
@@ -553,7 +509,7 @@
       "volumenMlUnidad": 645,
       "gama": "sobrado",
       "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/303153-250-250/Pisco-Horcon-Quemado-Artesanal-A%C3%B1ejado-35%C2%B0-645-cc.jpg?v=638776376682630000",
-      "id": 31
+      "id": 27
     },
     {
       "categoria": "piscola",
@@ -564,7 +520,7 @@
       "volumenMlUnidad": 750,
       "gama": "sobrado",
       "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/331325-250-250/Caja-6-un-Pisco-Alto-del-Carmen-Reservado-Transparente-40%C2%B0-750-cc.jpg?v=638776433058530000",
-      "id": 32
+      "id": 28
     },
     {
       "categoria": "ron",
@@ -575,7 +531,7 @@
       "volumenMlUnidad": 750,
       "gama": "rata",
       "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/304490-250-250/Ron-Cabo-Viejo-A%C3%B1ejo-Reserva-Especial-750-cc.jpg?v=638776380067700000",
-      "id": 33
+      "id": 29
     },
     {
       "categoria": "ron",
@@ -586,18 +542,7 @@
       "volumenMlUnidad": 1000,
       "gama": "normal",
       "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/572008-250-250/Ron-Barcelo-A%C3%B1ejo-375%C2%B0-1000-ml.jpg?v=639053140333100000",
-      "id": 34
-    },
-    {
-      "categoria": "ron",
-      "nombre": "Ron Bacardi Carta Blanca 40° 700 cc",
-      "tienda": "Jumbo",
-      "precio": 8190,
-      "unidades": 1,
-      "volumenMlUnidad": 700,
-      "gama": "normal",
-      "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/331626-250-250/Ron-Bacardi-Carta-Blanca-40%C2%B0-700-cc.jpg?v=638776433309570000",
-      "id": 35
+      "id": 30
     },
     {
       "categoria": "ron",
@@ -608,7 +553,18 @@
       "volumenMlUnidad": 980,
       "gama": "normal",
       "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/322094-250-250/Ron-Bacardi-Carta-Blanca-40%C2%B0-980-cc.jpg?v=638776424969570000",
-      "id": 36
+      "id": 31
+    },
+    {
+      "categoria": "ron",
+      "nombre": "Ron Bacardi Carta Blanca 40° 700 cc",
+      "tienda": "Jumbo",
+      "precio": 8190,
+      "unidades": 1,
+      "volumenMlUnidad": 700,
+      "gama": "normal",
+      "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/331626-250-250/Ron-Bacardi-Carta-Blanca-40%C2%B0-700-cc.jpg?v=638776433309570000",
+      "id": 32
     },
     {
       "categoria": "vodka",
@@ -619,7 +575,7 @@
       "volumenMlUnidad": 1000,
       "gama": "normal",
       "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/482089-250-250/Vodka-Stoli-Premium-40%C2%B0-1-L.jpg?v=638884641685300000",
-      "id": 37
+      "id": 33
     },
     {
       "categoria": "vodka",
@@ -630,7 +586,7 @@
       "volumenMlUnidad": 700,
       "gama": "rata",
       "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/307243-250-250/Vodka-raspberry-40%C2%B0-700-cc.jpg?v=638776384136370000",
-      "id": 38
+      "id": 34
     },
     {
       "categoria": "vodka",
@@ -641,7 +597,7 @@
       "volumenMlUnidad": 750,
       "gama": "normal",
       "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/649030-250-250/Vodka-Skyy-750-cc.jpg?v=639156688602530000",
-      "id": 39
+      "id": 35
     },
     {
       "categoria": "vodka",
@@ -652,7 +608,7 @@
       "volumenMlUnidad": 950,
       "gama": "rata",
       "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/535098-250-250/Vodka-Eristoff-Original-375%C2%B0-950-cc.jpg?v=638979453248430000",
-      "id": 40
+      "id": 36
     },
     {
       "categoria": "whiskey",
@@ -663,7 +619,7 @@
       "volumenMlUnidad": 750,
       "gama": "rata",
       "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/309804-250-250/Whisky-Blenders-Pride-29%C2%B0-750-cc.jpg?v=638776389912430000",
-      "id": 41
+      "id": 37
     },
     {
       "categoria": "whiskey",
@@ -674,7 +630,7 @@
       "volumenMlUnidad": 1000,
       "gama": "rata",
       "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/308954-250-250/Whisky-Blenders-Pride-40%C2%B0-1-L.jpg?v=638776387837100000",
-      "id": 42
+      "id": 38
     },
     {
       "categoria": "whiskey",
@@ -685,7 +641,7 @@
       "volumenMlUnidad": 700,
       "gama": "normal",
       "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/319456-250-250/Whisky-Ballantine-s-Wild-Sabor-Cereza-30%C2%B0-700-cc.jpg?v=638776417564800000",
-      "id": 43
+      "id": 39
     },
     {
       "categoria": "combos",
@@ -696,7 +652,7 @@
       "volumenMlUnidad": 4500,
       "gama": "normal",
       "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/548926-250-250/Whisky-12-A%C3%B1os-40%C2%B0-45-L.jpg?v=639005480217630000",
-      "id": 44
+      "id": 40
     },
     {
       "categoria": "whiskey",
@@ -707,7 +663,7 @@
       "volumenMlUnidad": 350,
       "gama": "normal",
       "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/533710-250-250/Whisky-Jack-Daniel-s-Old-N%C2%B07-40%C2%B0-350-cc.jpg?v=638979415725700000",
-      "id": 45
+      "id": 41
     },
     {
       "categoria": "whiskey",
@@ -718,7 +674,7 @@
       "volumenMlUnidad": 500,
       "gama": "normal",
       "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/498379-250-250/Whisky-Japones-Akashi-White-40%C2%B0-500-ml.jpg?v=638913491657600000",
-      "id": 46
+      "id": 42
     },
     {
       "categoria": "whiskey",
@@ -729,7 +685,7 @@
       "volumenMlUnidad": 1500,
       "gama": "normal",
       "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/675529-250-250/Whisky-Ballantine-s-Finest-40%C2%B0-15-L.jpg?v=639238948979900000",
-      "id": 47
+      "id": 43
     },
     {
       "categoria": "gin",
@@ -740,7 +696,7 @@
       "volumenMlUnidad": 700,
       "gama": "rata",
       "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/420089-250-250/Gin-Brighton-Tangerine-375%C2%B0-Botella-700-cc.jpg?v=638809547210130000",
-      "id": 48
+      "id": 44
     },
     {
       "categoria": "gin",
@@ -751,7 +707,7 @@
       "volumenMlUnidad": 750,
       "gama": "normal",
       "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/316316-250-250/Gin-Pueblo-40%C2%B0-botella-750-cc.jpg?v=638776407893700000",
-      "id": 49
+      "id": 45
     },
     {
       "categoria": "gin",
@@ -762,7 +718,7 @@
       "volumenMlUnidad": 473,
       "gama": "normal",
       "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/684337-250-250/Gin-Patagon-Berries-7%C2%B0-473-cc.jpg?v=639261398219230000",
-      "id": 50
+      "id": 46
     },
     {
       "categoria": "gin",
@@ -773,29 +729,18 @@
       "volumenMlUnidad": 500,
       "gama": "sobrado",
       "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/313388-250-250/Gin-Monkey-47-Schwarzwald-Dry-47%C2%B0-500-cc.jpg?v=638776399554000000",
-      "id": 51
+      "id": 47
     },
     {
       "categoria": "gin",
-      "nombre": "Gin Noveno Premium 40° 1 L",
+      "nombre": "Gin Beefeater Dry 40° 1000 cc",
       "tienda": "Jumbo",
-      "precio": 26990,
+      "precio": 21790,
       "unidades": 1,
       "volumenMlUnidad": 1000,
       "gama": "normal",
-      "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/451366-250-250/Gin-Noveno-Premium-40%C2%B0-1-L.jpg?v=638850943793870000",
-      "id": 52
-    },
-    {
-      "categoria": "jaeger",
-      "nombre": "Licor Jägermeister 35° 700 cc",
-      "tienda": "Jumbo",
-      "precio": 16890,
-      "unidades": 1,
-      "volumenMlUnidad": 700,
-      "gama": "normal",
-      "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/304410-250-250/Licor-de-hierbas-700-cc.jpg?v=638799881221770000",
-      "id": 53
+      "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/675605-250-250/Gin-Beefeater-Dry-40%C2%B0-1000-cc.jpg?v=639238949578770000",
+      "id": 48
     },
     {
       "categoria": "jaeger",
@@ -806,18 +751,7 @@
       "volumenMlUnidad": 1000,
       "gama": "normal",
       "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/309681-250-250/Licor-Jagermeister-35%C2%B0-1-L.jpg?v=638776389693370000",
-      "id": 54
-    },
-    {
-      "categoria": "jaeger",
-      "nombre": "Licor Jagermeister 35° 1.75 L",
-      "tienda": "Jumbo",
-      "precio": 35890,
-      "unidades": 1,
-      "volumenMlUnidad": 1750,
-      "gama": "normal",
-      "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/675393-250-250/Licor-Jagermeister-35%C2%B0-175-L.jpg?v=639238947998170000",
-      "id": 55
+      "id": 49
     },
     {
       "categoria": "combos",
@@ -828,7 +762,29 @@
       "volumenMlUnidad": 700,
       "gama": "normal",
       "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/304299-250-250/Licor-Jagermeister-700-cc.jpg?v=638776379771200000",
-      "id": 56
+      "id": 50
+    },
+    {
+      "categoria": "jaeger",
+      "nombre": "Licor Jägermeister 35° 700 cc",
+      "tienda": "Jumbo",
+      "precio": 16890,
+      "unidades": 1,
+      "volumenMlUnidad": 700,
+      "gama": "normal",
+      "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/304410-250-250/Licor-de-hierbas-700-cc.jpg?v=638799881221770000",
+      "id": 51
+    },
+    {
+      "categoria": "jaeger",
+      "nombre": "Licor Jagermeister 35° 1.75 L",
+      "tienda": "Jumbo",
+      "precio": 35890,
+      "unidades": 1,
+      "volumenMlUnidad": 1750,
+      "gama": "normal",
+      "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/675393-250-250/Licor-Jagermeister-35%C2%B0-175-L.jpg?v=639238947998170000",
+      "id": 52
     },
     {
       "categoria": "cola",
@@ -839,18 +795,18 @@
       "volumenMlUnidad": 1500,
       "gama": "neutral",
       "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/429110-250-250/Bebida-Pepsi-Zero-15-L.jpg?v=638812786626430000",
-      "id": 57
+      "id": 53
     },
     {
       "categoria": "cola",
-      "nombre": "Bebida Coca-Cola Original 2 L",
+      "nombre": "Bebida Coca-Cola Zero 2 L",
       "tienda": "Jumbo",
       "precio": 2590,
       "unidades": 1,
       "volumenMlUnidad": 2000,
       "gama": "neutral",
-      "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/672599-250-250/Bebida-Coca-Cola-Original-2-L.jpg?v=639237058144370000",
-      "id": 58
+      "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/672911-250-250/Bebida-Coca-Cola-Zero-2-L.jpg?v=639237058896330000",
+      "id": 54
     },
     {
       "categoria": "cola",
@@ -861,7 +817,7 @@
       "volumenMlUnidad": 3000,
       "gama": "neutral",
       "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/429117-250-250/Bebida-Pepsi-Zero-3-L.jpg?v=638812786652170000",
-      "id": 59
+      "id": 55
     },
     {
       "categoria": "combos",
@@ -872,18 +828,18 @@
       "volumenMlUnidad": 3000,
       "gama": "normal",
       "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/544900-250-250/Pack-3-un-Bebidas-Coca-Cola-Zero---Sprite-3-L.jpg?v=638995851241930000",
-      "id": 60
+      "id": 56
     },
     {
       "categoria": "combos",
-      "nombre": "Pack Bebida Coca-Cola Zero 3 L + Sprite Zero 3 L",
+      "nombre": "Pack Bebida Coca-Cola Zero 3 L + Fanta Sin Azúcar 3 L",
       "tienda": "Jumbo",
       "precio": 5590,
       "unidades": 1,
       "volumenMlUnidad": 3000,
       "gama": "normal",
-      "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/648797-250-250/Pack-Bebida-Coca-Cola-Zero-3-L---Sprite-Zero-3-L.jpg?v=639156687280270000",
-      "id": 61
+      "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/622508-250-250/Pack-Bebida-Coca-Cola-Zero-3-L---Fanta-Sin-Azucar-3-L.jpg?v=639123169860470000",
+      "id": 57
     },
     {
       "categoria": "cola",
@@ -894,7 +850,7 @@
       "volumenMlUnidad": 1250,
       "gama": "neutral",
       "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/508529-250-250/Bebida-Pepsi-Zero-125-L.jpg?v=638935566314800000",
-      "id": 62
+      "id": 58
     },
     {
       "categoria": "fanta",
@@ -905,18 +861,18 @@
       "volumenMlUnidad": 1750,
       "gama": "neutral",
       "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/496254-250-250/Bebida-Fanta-Sin-Azucar-175-L.jpg?v=638911647266800000",
-      "id": 63
+      "id": 59
     },
     {
       "categoria": "fanta",
-      "nombre": "Bebida Crush 3 L",
+      "nombre": "Bebida Crush Zero 3 L",
       "tienda": "Jumbo",
       "precio": 3290,
       "unidades": 1,
       "volumenMlUnidad": 3000,
       "gama": "neutral",
-      "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/297894-250-250/Bebida-Crush-3-L.jpg?v=638775744841430000",
-      "id": 64
+      "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/352624-250-250/Bebida-Crush-zero-3-L.jpg?v=638776693679300000",
+      "id": 60
     },
     {
       "categoria": "fanta",
@@ -927,7 +883,7 @@
       "volumenMlUnidad": 1500,
       "gama": "neutral",
       "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/704381-250-250/Bebida-Crush-15-L.jpg?v=639319809085670000",
-      "id": 65
+      "id": 61
     },
     {
       "categoria": "ginger",
@@ -938,7 +894,7 @@
       "volumenMlUnidad": 1500,
       "gama": "neutral",
       "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/309849-250-250/Bebida-Canada-Dry-Ginger-Ale-Zero-15-L.jpg?v=638776390036570000",
-      "id": 66
+      "id": 62
     },
     {
       "categoria": "ginger",
@@ -949,7 +905,7 @@
       "volumenMlUnidad": 3000,
       "gama": "neutral",
       "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/361575-250-250/Bebida-Canada-Dry-Ginger-Ale-zero-3-L.jpg?v=638776737974800000",
-      "id": 67
+      "id": 63
     },
     {
       "categoria": "sprite",
@@ -960,7 +916,7 @@
       "volumenMlUnidad": 1500,
       "gama": "neutral",
       "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/308072-250-250/Bebida-7Up-Light-15-L.jpg?v=638776386114370000",
-      "id": 68
+      "id": 64
     },
     {
       "categoria": "sprite",
@@ -971,7 +927,18 @@
       "volumenMlUnidad": 3000,
       "gama": "neutral",
       "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/297879-250-250/Bebida-7Up-3-L.jpg?v=638775744549200000",
-      "id": 69
+      "id": 65
+    },
+    {
+      "categoria": "sprite",
+      "nombre": "Bebida Sprite 1.75 L",
+      "tienda": "Jumbo",
+      "precio": 2590,
+      "unidades": 1,
+      "volumenMlUnidad": 1750,
+      "gama": "neutral",
+      "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/445880-250-250/Bebida-Sprite-175-L.jpg?v=638840476744230000",
+      "id": 66
     },
     {
       "categoria": "sprite",
@@ -982,7 +949,7 @@
       "volumenMlUnidad": 1250,
       "gama": "neutral",
       "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/691012-250-250/Bebida-7UP-Pink-Berry-Pet-125-L.jpg?v=639286262381730000",
-      "id": 70
+      "id": 67
     },
     {
       "categoria": "redbull",
@@ -993,7 +960,7 @@
       "volumenMlUnidad": 250,
       "gama": "neutral",
       "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/623248-250-250/Caja-24-un-Bebida-Energetica-Red-Bull-Spring-Pomelo-Floral-250-cc.jpg?v=639123189028330000",
-      "id": 71
+      "id": 68
     },
     {
       "categoria": "redbull",
@@ -1004,7 +971,7 @@
       "volumenMlUnidad": 250,
       "gama": "neutral",
       "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/625132-250-250/Bebida-Energetica-Red-Bull-Zero-250-ml.jpg?v=639123193587300000",
-      "id": 72
+      "id": 69
     },
     {
       "categoria": "redbull",
@@ -1015,7 +982,7 @@
       "volumenMlUnidad": 250,
       "gama": "neutral",
       "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/446458-250-250/Pack-4-un-Bebida-Energetica-Red-Bull-Yellow-Lata-250-ml.jpg?v=638841474480370000",
-      "id": 73
+      "id": 70
     },
     {
       "categoria": "redbull",
@@ -1026,7 +993,7 @@
       "volumenMlUnidad": 473,
       "gama": "neutral",
       "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/527886-250-250/Bebida-Energetica-Red-Bull-473-ml.jpg?v=638967404619630000",
-      "id": 74
+      "id": 71
     },
     {
       "categoria": "redbull",
@@ -1037,7 +1004,7 @@
       "volumenMlUnidad": 355,
       "gama": "neutral",
       "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/654488-250-250/Bebida-Energetica-Red-Bull-355-ml.jpg?v=639177367369170000",
-      "id": 75
+      "id": 72
     },
     {
       "categoria": "combos",
@@ -1048,7 +1015,7 @@
       "volumenMlUnidad": 275,
       "gama": "normal",
       "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/308634-250-250/Coctel-Ice-Tonic-Alto-del-Carmen--Tonica---Limon--7%C2%B0-275-cc.jpg?v=638776387291330000",
-      "id": 76
+      "id": 73
     },
     {
       "categoria": "jugo_watts",
@@ -1059,7 +1026,7 @@
       "volumenMlUnidad": 1000,
       "gama": "neutral",
       "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/374783-250-250/Jugo-100--fruta-pera-1-L.jpg?v=638776800856670000",
-      "id": 77
+      "id": 74
     },
     {
       "categoria": "hielo",
@@ -1070,7 +1037,7 @@
       "volumenMlUnidad": 2000,
       "gama": "neutral",
       "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/479728-250-250/Hielo-Rock-125-kg.jpg?v=638881345400030000",
-      "id": 78
+      "id": 75
     },
     {
       "categoria": "hielo",
@@ -1081,17 +1048,27 @@
       "volumenMlUnidad": 750,
       "gama": "neutral",
       "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/433920-250-250/Hielo-Whisky-Bolsa-2-kg.jpg?v=638823540205370000",
-      "id": 79
+      "id": 76
     },
     {
       "categoria": "cerveza",
-      "nombre": "Kross Cerveza odissea tropic ale lata 470 cc",
+      "nombre": "Royal Guard Cerveza royal guard cero premium lager botella 6 un de 355 cc",
       "tienda": "Unimarc",
-      "precio": 1000,
+      "precio": 8990,
+      "unidades": 6,
+      "volumenMlUnidad": 355,
+      "gama": "normal",
+      "id": 77
+    },
+    {
+      "categoria": "cerveza",
+      "nombre": "Coors Cerveza coors original lata 470 cc",
+      "tienda": "Unimarc",
+      "precio": 1290,
       "unidades": 1,
       "volumenMlUnidad": 470,
-      "gama": "sobrado",
-      "id": 80
+      "gama": "normal",
+      "id": 78
     },
     {
       "categoria": "cerveza",
@@ -1101,17 +1078,7 @@
       "unidades": 1,
       "volumenMlUnidad": 710,
       "gama": "rata",
-      "id": 81
-    },
-    {
-      "categoria": "cerveza",
-      "nombre": "Royal Guard Cerveza royal guard cero premium lager botella 6 un de 355 cc",
-      "tienda": "Unimarc",
-      "precio": 4990,
-      "unidades": 6,
-      "volumenMlUnidad": 355,
-      "gama": "normal",
-      "id": 82
+      "id": 79
     },
     {
       "categoria": "cerveza",
@@ -1121,7 +1088,7 @@
       "unidades": 1,
       "volumenMlUnidad": 650,
       "gama": "rata",
-      "id": 83
+      "id": 80
     },
     {
       "categoria": "cerveza",
@@ -1131,17 +1098,17 @@
       "unidades": 1,
       "volumenMlUnidad": 350,
       "gama": "sobrado",
-      "id": 84
+      "id": 81
     },
     {
       "categoria": "cerveza",
       "nombre": "Cristal Cerveza Pack cerveza cristal ultra liviana lata 6 un de 470 cc",
       "tienda": "Unimarc",
-      "precio": 4990,
+      "precio": 4490,
       "unidades": 6,
       "volumenMlUnidad": 470,
       "gama": "rata",
-      "id": 85
+      "id": 82
     },
     {
       "categoria": "cerveza",
@@ -1151,7 +1118,7 @@
       "unidades": 6,
       "volumenMlUnidad": 330,
       "gama": "normal",
-      "id": 86
+      "id": 83
     },
     {
       "categoria": "cerveza",
@@ -1161,7 +1128,7 @@
       "unidades": 1,
       "volumenMlUnidad": 330,
       "gama": "normal",
-      "id": 87
+      "id": 84
     },
     {
       "categoria": "cerveza",
@@ -1171,7 +1138,7 @@
       "unidades": 4,
       "volumenMlUnidad": 330,
       "gama": "sobrado",
-      "id": 88
+      "id": 85
     },
     {
       "categoria": "cerveza",
@@ -1181,7 +1148,7 @@
       "unidades": 24,
       "volumenMlUnidad": 350,
       "gama": "rata",
-      "id": 89
+      "id": 86
     },
     {
       "categoria": "cerveza",
@@ -1191,7 +1158,7 @@
       "unidades": 10,
       "volumenMlUnidad": 350,
       "gama": "sobrado",
-      "id": 90
+      "id": 87
     },
     {
       "categoria": "cerveza",
@@ -1201,27 +1168,27 @@
       "unidades": 1,
       "volumenMlUnidad": 473,
       "gama": "normal",
-      "id": 91
+      "id": 88
     },
     {
       "categoria": "cerveza",
-      "nombre": "Escudo Pack cerveza escudo lata 12 un de 350 cc",
+      "nombre": "Cristal Cerveza Pack cerveza cristal lata 12 un de 350 cc",
       "tienda": "Unimarc",
-      "precio": 6990,
+      "precio": 7490,
       "unidades": 12,
       "volumenMlUnidad": 350,
       "gama": "rata",
-      "id": 92
+      "id": 89
     },
     {
       "categoria": "cerveza",
-      "nombre": "Budweiser Pack cerveza budweiser lata 6 un de 473 cc",
+      "nombre": "Corona Cerveza corona extra lata 6 un de 473 cc",
       "tienda": "Unimarc",
-      "precio": 4990,
+      "precio": 6490,
       "unidades": 6,
       "volumenMlUnidad": 473,
       "gama": "normal",
-      "id": 93
+      "id": 90
     },
     {
       "categoria": "combos",
@@ -1231,7 +1198,7 @@
       "unidades": 24,
       "volumenMlUnidad": 330,
       "gama": "normal",
-      "id": 94
+      "id": 91
     },
     {
       "categoria": "cerveza",
@@ -1241,17 +1208,17 @@
       "unidades": 12,
       "volumenMlUnidad": 330,
       "gama": "normal",
-      "id": 95
+      "id": 92
     },
     {
       "categoria": "cerveza",
       "nombre": "Becker Pack cerveza becker lata 24 un de 354 cc",
       "tienda": "Unimarc",
-      "precio": 10490,
+      "precio": 9990,
       "unidades": 24,
       "volumenMlUnidad": 354,
       "gama": "rata",
-      "id": 96
+      "id": 93
     },
     {
       "categoria": "cerveza",
@@ -1261,7 +1228,7 @@
       "unidades": 24,
       "volumenMlUnidad": 355,
       "gama": "rata",
-      "id": 97
+      "id": 94
     },
     {
       "categoria": "cerveza",
@@ -1271,7 +1238,7 @@
       "unidades": 24,
       "volumenMlUnidad": 330,
       "gama": "normal",
-      "id": 98
+      "id": 95
     },
     {
       "categoria": "cerveza",
@@ -1281,37 +1248,17 @@
       "unidades": 24,
       "volumenMlUnidad": 300,
       "gama": "normal",
-      "id": 99
+      "id": 96
     },
     {
       "categoria": "cerveza",
       "nombre": "Heineken Pack cerveza heineken lata 12 un de 355 cc",
       "tienda": "Unimarc",
-      "precio": 8990,
+      "precio": 7990,
       "unidades": 12,
       "volumenMlUnidad": 355,
       "gama": "normal",
-      "id": 100
-    },
-    {
-      "categoria": "cerveza",
-      "nombre": "Austral Pack cerveza austral calafate lata 6 un de 350 cc",
-      "tienda": "Unimarc",
-      "precio": 7490,
-      "unidades": 6,
-      "volumenMlUnidad": 350,
-      "gama": "sobrado",
-      "id": 101
-    },
-    {
-      "categoria": "piscola",
-      "nombre": "Tres Erres Pisco especial tres erres 750 cc",
-      "tienda": "Unimarc",
-      "precio": 6190,
-      "unidades": 1,
-      "volumenMlUnidad": 750,
-      "gama": "normal",
-      "id": 102
+      "id": 97
     },
     {
       "categoria": "piscola",
@@ -1321,7 +1268,27 @@
       "unidades": 1,
       "volumenMlUnidad": 1000,
       "gama": "normal",
-      "id": 103
+      "id": 98
+    },
+    {
+      "categoria": "piscola",
+      "nombre": "Brujas De Salamanca Pisco brujas de salamanca reservado 40° botella 700 cc",
+      "tienda": "Unimarc",
+      "precio": 6490,
+      "unidades": 1,
+      "volumenMlUnidad": 700,
+      "gama": "sobrado",
+      "id": 99
+    },
+    {
+      "categoria": "piscola",
+      "nombre": "Tres Erres Pisco especial tres erres 750 cc",
+      "tienda": "Unimarc",
+      "precio": 6190,
+      "unidades": 1,
+      "volumenMlUnidad": 750,
+      "gama": "normal",
+      "id": 100
     },
     {
       "categoria": "combos",
@@ -1331,17 +1298,7 @@
       "unidades": 1,
       "volumenMlUnidad": 750,
       "gama": "normal",
-      "id": 104
-    },
-    {
-      "categoria": "piscola",
-      "nombre": "Artesanos Del Cochiguaz Pisco artesanos del cochiguaz especial 35° botella 700 cc",
-      "tienda": "Unimarc",
-      "precio": 4990,
-      "unidades": 1,
-      "volumenMlUnidad": 700,
-      "gama": "normal",
-      "id": 105
+      "id": 101
     },
     {
       "categoria": "piscola",
@@ -1351,7 +1308,7 @@
       "unidades": 1,
       "volumenMlUnidad": 645,
       "gama": "sobrado",
-      "id": 106
+      "id": 102
     },
     {
       "categoria": "piscola",
@@ -1361,7 +1318,7 @@
       "unidades": 1,
       "volumenMlUnidad": 1500,
       "gama": "normal",
-      "id": 107
+      "id": 103
     },
     {
       "categoria": "ron",
@@ -1371,7 +1328,7 @@
       "unidades": 1,
       "volumenMlUnidad": 980,
       "gama": "normal",
-      "id": 108
+      "id": 104
     },
     {
       "categoria": "ron",
@@ -1381,7 +1338,7 @@
       "unidades": 1,
       "volumenMlUnidad": 700,
       "gama": "sobrado",
-      "id": 109
+      "id": 105
     },
     {
       "categoria": "vodka",
@@ -1391,7 +1348,7 @@
       "unidades": 1,
       "volumenMlUnidad": 700,
       "gama": "rata",
-      "id": 110
+      "id": 106
     },
     {
       "categoria": "vodka",
@@ -1401,7 +1358,7 @@
       "unidades": 1,
       "volumenMlUnidad": 750,
       "gama": "rata",
-      "id": 111
+      "id": 107
     },
     {
       "categoria": "vodka",
@@ -1411,7 +1368,7 @@
       "unidades": 1,
       "volumenMlUnidad": 950,
       "gama": "rata",
-      "id": 112
+      "id": 108
     },
     {
       "categoria": "vodka",
@@ -1421,7 +1378,7 @@
       "unidades": 1,
       "volumenMlUnidad": 1000,
       "gama": "normal",
-      "id": 113
+      "id": 109
     },
     {
       "categoria": "whiskey",
@@ -1431,7 +1388,7 @@
       "unidades": 1,
       "volumenMlUnidad": 750,
       "gama": "normal",
-      "id": 114
+      "id": 110
     },
     {
       "categoria": "whiskey",
@@ -1441,7 +1398,7 @@
       "unidades": 1,
       "volumenMlUnidad": 1000,
       "gama": "rata",
-      "id": 115
+      "id": 111
     },
     {
       "categoria": "whiskey",
@@ -1451,7 +1408,7 @@
       "unidades": 1,
       "volumenMlUnidad": 700,
       "gama": "normal",
-      "id": 116
+      "id": 112
     },
     {
       "categoria": "whiskey",
@@ -1461,7 +1418,7 @@
       "unidades": 1,
       "volumenMlUnidad": 1500,
       "gama": "normal",
-      "id": 117
+      "id": 113
     },
     {
       "categoria": "gin",
@@ -1471,17 +1428,17 @@
       "unidades": 1,
       "volumenMlUnidad": 1000,
       "gama": "normal",
-      "id": 118
+      "id": 114
     },
     {
       "categoria": "gin",
-      "nombre": "Brighton Gin brighton pink botella 700 cc",
+      "nombre": "Brighton Gin brighton tangerine botella 700 cc",
       "tienda": "Unimarc",
-      "precio": 10990,
+      "precio": 9390,
       "unidades": 1,
       "volumenMlUnidad": 700,
       "gama": "rata",
-      "id": 119
+      "id": 115
     },
     {
       "categoria": "gin",
@@ -1491,7 +1448,7 @@
       "unidades": 1,
       "volumenMlUnidad": 750,
       "gama": "normal",
-      "id": 120
+      "id": 116
     },
     {
       "categoria": "combos",
@@ -1501,7 +1458,7 @@
       "unidades": 1,
       "volumenMlUnidad": 700,
       "gama": "normal",
-      "id": 121
+      "id": 117
     },
     {
       "categoria": "jaeger",
@@ -1511,7 +1468,7 @@
       "unidades": 1,
       "volumenMlUnidad": 700,
       "gama": "normal",
-      "id": 122
+      "id": 118
     },
     {
       "categoria": "cola",
@@ -1521,7 +1478,7 @@
       "unidades": 1,
       "volumenMlUnidad": 1000,
       "gama": "neutral",
-      "id": 123
+      "id": 119
     },
     {
       "categoria": "cola",
@@ -1531,7 +1488,7 @@
       "unidades": 1,
       "volumenMlUnidad": 3000,
       "gama": "neutral",
-      "id": 124
+      "id": 120
     },
     {
       "categoria": "combos",
@@ -1541,7 +1498,7 @@
       "unidades": 2,
       "volumenMlUnidad": 3000,
       "gama": "normal",
-      "id": 125
+      "id": 121
     },
     {
       "categoria": "cola",
@@ -1551,7 +1508,7 @@
       "unidades": 1,
       "volumenMlUnidad": 1500,
       "gama": "neutral",
-      "id": 126
+      "id": 122
     },
     {
       "categoria": "cola",
@@ -1561,7 +1518,7 @@
       "unidades": 1,
       "volumenMlUnidad": 1250,
       "gama": "neutral",
-      "id": 127
+      "id": 123
     },
     {
       "categoria": "fanta",
@@ -1571,7 +1528,7 @@
       "unidades": 1,
       "volumenMlUnidad": 1750,
       "gama": "neutral",
-      "id": 128
+      "id": 124
     },
     {
       "categoria": "fanta",
@@ -1581,7 +1538,7 @@
       "unidades": 1,
       "volumenMlUnidad": 3000,
       "gama": "neutral",
-      "id": 129
+      "id": 125
     },
     {
       "categoria": "fanta",
@@ -1591,7 +1548,7 @@
       "unidades": 1,
       "volumenMlUnidad": 1500,
       "gama": "neutral",
-      "id": 130
+      "id": 126
     },
     {
       "categoria": "fanta",
@@ -1601,7 +1558,7 @@
       "unidades": 1,
       "volumenMlUnidad": 1250,
       "gama": "neutral",
-      "id": 131
+      "id": 127
     },
     {
       "categoria": "ginger",
@@ -1611,7 +1568,7 @@
       "unidades": 1,
       "volumenMlUnidad": 1500,
       "gama": "neutral",
-      "id": 132
+      "id": 128
     },
     {
       "categoria": "ginger",
@@ -1621,7 +1578,7 @@
       "unidades": 1,
       "volumenMlUnidad": 3000,
       "gama": "neutral",
-      "id": 133
+      "id": 129
     },
     {
       "categoria": "sprite",
@@ -1631,7 +1588,7 @@
       "unidades": 1,
       "volumenMlUnidad": 1750,
       "gama": "neutral",
-      "id": 134
+      "id": 130
     },
     {
       "categoria": "sprite",
@@ -1641,7 +1598,7 @@
       "unidades": 1,
       "volumenMlUnidad": 3000,
       "gama": "neutral",
-      "id": 135
+      "id": 131
     },
     {
       "categoria": "sprite",
@@ -1651,7 +1608,7 @@
       "unidades": 1,
       "volumenMlUnidad": 1500,
       "gama": "neutral",
-      "id": 136
+      "id": 132
     },
     {
       "categoria": "sprite",
@@ -1661,7 +1618,7 @@
       "unidades": 1,
       "volumenMlUnidad": 1250,
       "gama": "neutral",
-      "id": 137
+      "id": 133
     },
     {
       "categoria": "redbull",
@@ -1671,7 +1628,7 @@
       "unidades": 1,
       "volumenMlUnidad": 250,
       "gama": "neutral",
-      "id": 138
+      "id": 134
     },
     {
       "categoria": "redbull",
@@ -1681,7 +1638,7 @@
       "unidades": 1,
       "volumenMlUnidad": 355,
       "gama": "neutral",
-      "id": 139
+      "id": 135
     },
     {
       "categoria": "redbull",
@@ -1691,7 +1648,7 @@
       "unidades": 4,
       "volumenMlUnidad": 250,
       "gama": "neutral",
-      "id": 140
+      "id": 136
     },
     {
       "categoria": "jugo_watts",
@@ -1701,7 +1658,7 @@
       "unidades": 1,
       "volumenMlUnidad": 1000,
       "gama": "neutral",
-      "id": 141
+      "id": 137
     },
     {
       "categoria": "jugo_watts",
@@ -1711,7 +1668,7 @@
       "unidades": 1,
       "volumenMlUnidad": 1500,
       "gama": "neutral",
-      "id": 142
+      "id": 138
     },
     {
       "categoria": "jugo_watts",
@@ -1721,7 +1678,7 @@
       "unidades": 1,
       "volumenMlUnidad": 1600,
       "gama": "neutral",
-      "id": 143
+      "id": 139
     },
     {
       "categoria": "hielo",
@@ -1731,7 +1688,7 @@
       "unidades": 1,
       "volumenMlUnidad": 2000,
       "gama": "neutral",
-      "id": 144
+      "id": 140
     },
     {
       "categoria": "cerveza",
@@ -1741,7 +1698,7 @@
       "unidades": 24,
       "volumenMlUnidad": 470,
       "gama": "rata",
-      "id": 145
+      "id": 141
     },
     {
       "categoria": "cerveza",
@@ -1751,7 +1708,7 @@
       "unidades": 24,
       "volumenMlUnidad": 330,
       "gama": "normal",
-      "id": 146
+      "id": 142
     },
     {
       "categoria": "cerveza",
@@ -1761,7 +1718,7 @@
       "unidades": 24,
       "volumenMlUnidad": 355,
       "gama": "normal",
-      "id": 147
+      "id": 143
     },
     {
       "categoria": "cerveza",
@@ -1771,7 +1728,7 @@
       "unidades": 24,
       "volumenMlUnidad": 473,
       "gama": "rata",
-      "id": 148
+      "id": 144
     },
     {
       "categoria": "cerveza",
@@ -1781,7 +1738,7 @@
       "unidades": 12,
       "volumenMlUnidad": 330,
       "gama": "sobrado",
-      "id": 149
+      "id": 145
     },
     {
       "categoria": "cerveza",
@@ -1791,17 +1748,17 @@
       "unidades": 1,
       "volumenMlUnidad": 330,
       "gama": "normal",
-      "id": 150
+      "id": 146
     },
     {
       "categoria": "cerveza",
-      "nombre": "Cerveza Escudo Silver lata 470 CC",
+      "nombre": "Cerveza Escudo Lata 470 CC",
       "tienda": "Liquidos",
-      "precio": 1809,
+      "precio": 1894,
       "unidades": 1,
       "volumenMlUnidad": 470,
       "gama": "rata",
-      "id": 151
+      "id": 147
     },
     {
       "categoria": "cerveza",
@@ -1811,7 +1768,7 @@
       "unidades": 12,
       "volumenMlUnidad": 473,
       "gama": "rata",
-      "id": 152
+      "id": 148
     },
     {
       "categoria": "cerveza",
@@ -1821,7 +1778,7 @@
       "unidades": 6,
       "volumenMlUnidad": 500,
       "gama": "normal",
-      "id": 153
+      "id": 149
     },
     {
       "categoria": "cerveza",
@@ -1831,7 +1788,7 @@
       "unidades": 6,
       "volumenMlUnidad": 355,
       "gama": "normal",
-      "id": 154
+      "id": 150
     },
     {
       "categoria": "cerveza",
@@ -1841,7 +1798,7 @@
       "unidades": 1,
       "volumenMlUnidad": 355,
       "gama": "normal",
-      "id": 155
+      "id": 151
     },
     {
       "categoria": "cerveza",
@@ -1851,17 +1808,17 @@
       "unidades": 1,
       "volumenMlUnidad": 500,
       "gama": "normal",
-      "id": 156
+      "id": 152
     },
     {
       "categoria": "cerveza",
       "nombre": "Cerveza Becker lata 473 CC",
       "tienda": "Liquidos",
-      "precio": 1586,
+      "precio": 2093,
       "unidades": 1,
       "volumenMlUnidad": 473,
       "gama": "rata",
-      "id": 157
+      "id": 153
     },
     {
       "categoria": "cerveza",
@@ -1871,7 +1828,7 @@
       "unidades": 1,
       "volumenMlUnidad": 350,
       "gama": "normal",
-      "id": 158
+      "id": 154
     },
     {
       "categoria": "cerveza",
@@ -1881,7 +1838,7 @@
       "unidades": 6,
       "volumenMlUnidad": 473,
       "gama": "normal",
-      "id": 159
+      "id": 155
     },
     {
       "categoria": "cerveza",
@@ -1891,7 +1848,7 @@
       "unidades": 6,
       "volumenMlUnidad": 470,
       "gama": "normal",
-      "id": 160
+      "id": 156
     },
     {
       "categoria": "cerveza",
@@ -1901,7 +1858,7 @@
       "unidades": 12,
       "volumenMlUnidad": 470,
       "gama": "rata",
-      "id": 161
+      "id": 157
     },
     {
       "categoria": "combos",
@@ -1911,7 +1868,7 @@
       "unidades": 24,
       "volumenMlUnidad": 470,
       "gama": "normal",
-      "id": 162
+      "id": 158
     },
     {
       "categoria": "piscola",
@@ -1921,7 +1878,7 @@
       "unidades": 6,
       "volumenMlUnidad": 1000,
       "gama": "normal",
-      "id": 163
+      "id": 159
     },
     {
       "categoria": "piscola",
@@ -1931,7 +1888,7 @@
       "unidades": 6,
       "volumenMlUnidad": 750,
       "gama": "normal",
-      "id": 164
+      "id": 160
     },
     {
       "categoria": "combos",
@@ -1941,7 +1898,7 @@
       "unidades": 1,
       "volumenMlUnidad": 1000,
       "gama": "normal",
-      "id": 165
+      "id": 161
     },
     {
       "categoria": "piscola",
@@ -1951,7 +1908,7 @@
       "unidades": 1,
       "volumenMlUnidad": 1000,
       "gama": "normal",
-      "id": 166
+      "id": 162
     },
     {
       "categoria": "piscola",
@@ -1961,7 +1918,7 @@
       "unidades": 1,
       "volumenMlUnidad": 750,
       "gama": "normal",
-      "id": 167
+      "id": 163
     },
     {
       "categoria": "combos",
@@ -1971,7 +1928,7 @@
       "unidades": 1,
       "volumenMlUnidad": 750,
       "gama": "normal",
-      "id": 168
+      "id": 164
     },
     {
       "categoria": "piscola",
@@ -1981,7 +1938,7 @@
       "unidades": 1,
       "volumenMlUnidad": 1500,
       "gama": "normal",
-      "id": 169
+      "id": 165
     },
     {
       "categoria": "combos",
@@ -1991,7 +1948,7 @@
       "unidades": 1,
       "volumenMlUnidad": 1500,
       "gama": "normal",
-      "id": 170
+      "id": 166
     },
     {
       "categoria": "ron",
@@ -2001,7 +1958,7 @@
       "unidades": 1,
       "volumenMlUnidad": 700,
       "gama": "normal",
-      "id": 171
+      "id": 167
     },
     {
       "categoria": "ron",
@@ -2011,7 +1968,7 @@
       "unidades": 1,
       "volumenMlUnidad": 750,
       "gama": "normal",
-      "id": 172
+      "id": 168
     },
     {
       "categoria": "ron",
@@ -2021,7 +1978,7 @@
       "unidades": 1,
       "volumenMlUnidad": 1000,
       "gama": "normal",
-      "id": 173
+      "id": 169
     },
     {
       "categoria": "vodka",
@@ -2031,7 +1988,7 @@
       "unidades": 6,
       "volumenMlUnidad": 750,
       "gama": "normal",
-      "id": 174
+      "id": 170
     },
     {
       "categoria": "vodka",
@@ -2041,7 +1998,7 @@
       "unidades": 1,
       "volumenMlUnidad": 1000,
       "gama": "normal",
-      "id": 175
+      "id": 171
     },
     {
       "categoria": "vodka",
@@ -2051,7 +2008,7 @@
       "unidades": 1,
       "volumenMlUnidad": 750,
       "gama": "normal",
-      "id": 176
+      "id": 172
     },
     {
       "categoria": "vodka",
@@ -2061,7 +2018,7 @@
       "unidades": 6,
       "volumenMlUnidad": 1000,
       "gama": "normal",
-      "id": 177
+      "id": 173
     },
     {
       "categoria": "vodka",
@@ -2071,7 +2028,7 @@
       "unidades": 1,
       "volumenMlUnidad": 700,
       "gama": "rata",
-      "id": 178
+      "id": 174
     },
     {
       "categoria": "vodka",
@@ -2081,7 +2038,7 @@
       "unidades": 6,
       "volumenMlUnidad": 700,
       "gama": "rata",
-      "id": 179
+      "id": 175
     },
     {
       "categoria": "whiskey",
@@ -2091,7 +2048,7 @@
       "unidades": 6,
       "volumenMlUnidad": 750,
       "gama": "normal",
-      "id": 180
+      "id": 176
     },
     {
       "categoria": "whiskey",
@@ -2101,7 +2058,7 @@
       "unidades": 1,
       "volumenMlUnidad": 750,
       "gama": "normal",
-      "id": 181
+      "id": 177
     },
     {
       "categoria": "whiskey",
@@ -2111,7 +2068,7 @@
       "unidades": 1,
       "volumenMlUnidad": 1000,
       "gama": "normal",
-      "id": 182
+      "id": 178
     },
     {
       "categoria": "whiskey",
@@ -2121,7 +2078,7 @@
       "unidades": 3,
       "volumenMlUnidad": 1000,
       "gama": "sobrado",
-      "id": 183
+      "id": 179
     },
     {
       "categoria": "whiskey",
@@ -2131,7 +2088,7 @@
       "unidades": 4,
       "volumenMlUnidad": 1000,
       "gama": "normal",
-      "id": 184
+      "id": 180
     },
     {
       "categoria": "whiskey",
@@ -2141,7 +2098,7 @@
       "unidades": 4,
       "volumenMlUnidad": 750,
       "gama": "normal",
-      "id": 185
+      "id": 181
     },
     {
       "categoria": "whiskey",
@@ -2151,7 +2108,7 @@
       "unidades": 1,
       "volumenMlUnidad": 700,
       "gama": "normal",
-      "id": 186
+      "id": 182
     },
     {
       "categoria": "whiskey",
@@ -2161,7 +2118,7 @@
       "unidades": 6,
       "volumenMlUnidad": 1000,
       "gama": "normal",
-      "id": 187
+      "id": 183
     },
     {
       "categoria": "whiskey",
@@ -2171,7 +2128,7 @@
       "unidades": 3,
       "volumenMlUnidad": 750,
       "gama": "normal",
-      "id": 188
+      "id": 184
     },
     {
       "categoria": "gin",
@@ -2181,7 +2138,7 @@
       "unidades": 1,
       "volumenMlUnidad": 750,
       "gama": "normal",
-      "id": 189
+      "id": 185
     },
     {
       "categoria": "gin",
@@ -2191,7 +2148,7 @@
       "unidades": 1,
       "volumenMlUnidad": 700,
       "gama": "normal",
-      "id": 190
+      "id": 186
     },
     {
       "categoria": "gin",
@@ -2201,7 +2158,7 @@
       "unidades": 6,
       "volumenMlUnidad": 700,
       "gama": "normal",
-      "id": 191
+      "id": 187
     },
     {
       "categoria": "jaeger",
@@ -2211,7 +2168,7 @@
       "unidades": 3,
       "volumenMlUnidad": 700,
       "gama": "normal",
-      "id": 192
+      "id": 188
     },
     {
       "categoria": "jaeger",
@@ -2221,7 +2178,7 @@
       "unidades": 1,
       "volumenMlUnidad": 1000,
       "gama": "normal",
-      "id": 193
+      "id": 189
     },
     {
       "categoria": "jaeger",
@@ -2231,7 +2188,7 @@
       "unidades": 1,
       "volumenMlUnidad": 700,
       "gama": "normal",
-      "id": 194
+      "id": 190
     },
     {
       "categoria": "jaeger",
@@ -2241,7 +2198,7 @@
       "unidades": 3,
       "volumenMlUnidad": 1000,
       "gama": "normal",
-      "id": 195
+      "id": 191
     },
     {
       "categoria": "combos",
@@ -2251,7 +2208,7 @@
       "unidades": 1,
       "volumenMlUnidad": 700,
       "gama": "normal",
-      "id": 196
+      "id": 192
     },
     {
       "categoria": "cola",
@@ -2261,7 +2218,7 @@
       "unidades": 6,
       "volumenMlUnidad": 3000,
       "gama": "neutral",
-      "id": 197
+      "id": 193
     },
     {
       "categoria": "cola",
@@ -2271,7 +2228,7 @@
       "unidades": 6,
       "volumenMlUnidad": 1500,
       "gama": "neutral",
-      "id": 198
+      "id": 194
     },
     {
       "categoria": "cola",
@@ -2281,7 +2238,7 @@
       "unidades": 1,
       "volumenMlUnidad": 3000,
       "gama": "neutral",
-      "id": 199
+      "id": 195
     },
     {
       "categoria": "cola",
@@ -2291,7 +2248,7 @@
       "unidades": 1,
       "volumenMlUnidad": 1500,
       "gama": "neutral",
-      "id": 200
+      "id": 196
     },
     {
       "categoria": "cola",
@@ -2301,7 +2258,7 @@
       "unidades": 1,
       "volumenMlUnidad": 2000,
       "gama": "neutral",
-      "id": 201
+      "id": 197
     },
     {
       "categoria": "fanta",
@@ -2311,7 +2268,7 @@
       "unidades": 1,
       "volumenMlUnidad": 1500,
       "gama": "neutral",
-      "id": 202
+      "id": 198
     },
     {
       "categoria": "fanta",
@@ -2321,7 +2278,7 @@
       "unidades": 1,
       "volumenMlUnidad": 3000,
       "gama": "neutral",
-      "id": 203
+      "id": 199
     },
     {
       "categoria": "ginger",
@@ -2331,7 +2288,7 @@
       "unidades": 6,
       "volumenMlUnidad": 1500,
       "gama": "neutral",
-      "id": 204
+      "id": 200
     },
     {
       "categoria": "ginger",
@@ -2341,7 +2298,7 @@
       "unidades": 1,
       "volumenMlUnidad": 1500,
       "gama": "neutral",
-      "id": 205
+      "id": 201
     },
     {
       "categoria": "ginger",
@@ -2351,7 +2308,7 @@
       "unidades": 1,
       "volumenMlUnidad": 3000,
       "gama": "neutral",
-      "id": 206
+      "id": 202
     },
     {
       "categoria": "sprite",
@@ -2361,7 +2318,7 @@
       "unidades": 1,
       "volumenMlUnidad": 3000,
       "gama": "neutral",
-      "id": 207
+      "id": 203
     },
     {
       "categoria": "sprite",
@@ -2371,7 +2328,7 @@
       "unidades": 1,
       "volumenMlUnidad": 1500,
       "gama": "neutral",
-      "id": 208
+      "id": 204
     },
     {
       "categoria": "sprite",
@@ -2381,7 +2338,7 @@
       "unidades": 6,
       "volumenMlUnidad": 1500,
       "gama": "neutral",
-      "id": 209
+      "id": 205
     },
     {
       "categoria": "sprite",
@@ -2391,7 +2348,7 @@
       "unidades": 6,
       "volumenMlUnidad": 3000,
       "gama": "neutral",
-      "id": 210
+      "id": 206
     },
     {
       "categoria": "redbull",
@@ -2401,7 +2358,7 @@
       "unidades": 6,
       "volumenMlUnidad": 250,
       "gama": "neutral",
-      "id": 211
+      "id": 207
     },
     {
       "categoria": "redbull",
@@ -2411,7 +2368,7 @@
       "unidades": 1,
       "volumenMlUnidad": 250,
       "gama": "neutral",
-      "id": 212
+      "id": 208
     },
     {
       "categoria": "redbull",
@@ -2421,7 +2378,7 @@
       "unidades": 1,
       "volumenMlUnidad": 355,
       "gama": "neutral",
-      "id": 213
+      "id": 209
     },
     {
       "categoria": "redbull",
@@ -2431,7 +2388,7 @@
       "unidades": 4,
       "volumenMlUnidad": 250,
       "gama": "neutral",
-      "id": 214
+      "id": 210
     },
     {
       "categoria": "redbull",
@@ -2441,7 +2398,7 @@
       "unidades": 12,
       "volumenMlUnidad": 250,
       "gama": "neutral",
-      "id": 215
+      "id": 211
     },
     {
       "categoria": "combos",
@@ -2451,7 +2408,7 @@
       "unidades": 4,
       "volumenMlUnidad": 750,
       "gama": "normal",
-      "id": 216
+      "id": 212
     },
     {
       "categoria": "combos",
@@ -2461,7 +2418,7 @@
       "unidades": 4,
       "volumenMlUnidad": 700,
       "gama": "normal",
-      "id": 217
+      "id": 213
     },
     {
       "categoria": "tonica",
@@ -2471,7 +2428,7 @@
       "unidades": 6,
       "volumenMlUnidad": 1500,
       "gama": "neutral",
-      "id": 218
+      "id": 214
     },
     {
       "categoria": "tonica",
@@ -2481,7 +2438,7 @@
       "unidades": 1,
       "volumenMlUnidad": 1500,
       "gama": "neutral",
-      "id": 219
+      "id": 215
     },
     {
       "categoria": "jugo_watts",
@@ -2491,7 +2448,7 @@
       "unidades": 1,
       "volumenMlUnidad": 1500,
       "gama": "neutral",
-      "id": 220
+      "id": 216
     },
     {
       "categoria": "hielo",
@@ -2501,7 +2458,7 @@
       "unidades": 1,
       "volumenMlUnidad": 2000,
       "gama": "neutral",
-      "id": 221
+      "id": 217
     }
   ]
 }
