@@ -1,7 +1,7 @@
 {
  "last_updated": "2026-12-16",
- "total_tracked": 1436,
- "all_time_lows_count": 35,
+ "total_tracked": 1439,
+ "all_time_lows_count": 41,
  "items": {
   "Jumbo___Cerveza Lager lata 470ml": {
    "tienda": "Jumbo",
@@ -8295,17 +8295,21 @@
   "Jumbo___Bebida Sprite Sin Azúcar 1.5 L": {
    "tienda": "Jumbo",
    "nombre": "Bebida Sprite Sin Azúcar 1.5 L",
-   "min": 2290,
+   "min": 1450,
    "max": 2290,
-   "avg": 2290,
-   "cur": 2290,
+   "avg": 1870,
+   "cur": 1450,
    "isMin": true,
-   "diff": 0.0,
-   "obsCount": 1,
+   "diff": -22.5,
+   "obsCount": 2,
    "pts": [
     [
      "2026-06-07",
      2290
+    ],
+    [
+     "2026-12-16",
+     1450
     ]
    ]
   },
@@ -22620,10 +22624,10 @@
    "nombre": "Heineken Pack cerveza heineken lata 12 un de 355 cc",
    "min": 6990,
    "max": 11990,
-   "avg": 8080,
-   "cur": 8990,
+   "avg": 8070,
+   "cur": 7890,
    "isMin": false,
-   "diff": 11.3,
+   "diff": -2.2,
    "obsCount": 109,
    "pts": [
     [
@@ -23060,7 +23064,7 @@
     ],
     [
      "2026-12-16",
-     8990
+     7890
     ]
    ]
   },
@@ -23490,10 +23494,10 @@
    "nombre": "Quilmes Pack cerveza quilmes clásica botella 24 un de 300 cc",
    "min": 5490,
    "max": 19990,
-   "avg": 11851,
-   "cur": 11990,
+   "avg": 11841,
+   "cur": 10990,
    "isMin": false,
-   "diff": 1.2,
+   "diff": -7.2,
    "obsCount": 95,
    "pts": [
     [
@@ -23874,7 +23878,7 @@
     ],
     [
      "2026-12-16",
-     11990
+     10990
     ]
    ]
   },
@@ -54225,11 +54229,11 @@
    "nombre": "Gin Beefeater Dry 40° 1000 cc",
    "min": 15043,
    "max": 21790,
-   "avg": 20809,
+   "avg": 20820,
    "cur": 21790,
    "isMin": false,
    "diff": 4.7,
-   "obsCount": 83,
+   "obsCount": 84,
    "pts": [
     [
      "2026-06-12",
@@ -54561,6 +54565,10 @@
     ],
     [
      "2026-12-14",
+     21790
+    ],
+    [
+     "2026-12-16",
      21790
     ]
    ]
@@ -61043,11 +61051,11 @@
    "nombre": "Cerveza Leyendas de Origen Trauco Amber Lager 5.5° 473 cc",
    "min": 1000,
    "max": 1390,
-   "avg": 1022,
+   "avg": 1021,
    "cur": 1000,
    "isMin": true,
-   "diff": -2.2,
-   "obsCount": 18,
+   "diff": -2.1,
+   "obsCount": 19,
    "pts": [
     [
      "2026-06-23",
@@ -61119,6 +61127,10 @@
     ],
     [
      "2026-11-18",
+     1000
+    ],
+    [
+     "2026-12-16",
      1000
     ]
    ]
@@ -63180,13 +63192,13 @@
   "Unimarc___Beefeater Gin london dry beefeater botella 1 lt": {
    "tienda": "Unimarc",
    "nombre": "Beefeater Gin london dry beefeater botella 1 lt",
-   "min": 18890,
+   "min": 18690,
    "max": 22850,
-   "avg": 19395,
-   "cur": 21490,
-   "isMin": false,
-   "diff": 10.8,
-   "obsCount": 13,
+   "avg": 19344,
+   "cur": 18690,
+   "isMin": true,
+   "diff": -3.4,
+   "obsCount": 14,
    "pts": [
     [
      "2026-06-24",
@@ -63239,6 +63251,10 @@
     [
      "2026-09-23",
      21490
+    ],
+    [
+     "2026-12-16",
+     18690
     ]
    ]
   },
@@ -66771,11 +66787,11 @@
    "nombre": "Watts Néctar fresco watt's selección frambuesa tetra 1.6 l",
    "min": 4990,
    "max": 6690,
-   "avg": 6542,
+   "avg": 6548,
    "cur": 6690,
    "isMin": false,
-   "diff": 2.3,
-   "obsCount": 25,
+   "diff": 2.2,
+   "obsCount": 26,
    "pts": [
     [
      "2026-07-02",
@@ -66875,6 +66891,10 @@
     ],
     [
      "2026-10-11",
+     6690
+    ],
+    [
+     "2026-12-16",
      6690
     ]
    ]
@@ -68726,10 +68746,14 @@
    "cur": 9990,
    "isMin": true,
    "diff": 0.0,
-   "obsCount": 1,
+   "obsCount": 2,
    "pts": [
     [
      "2026-07-12",
+     9990
+    ],
+    [
+     "2026-12-16",
      9990
     ]
    ]
@@ -68847,17 +68871,21 @@
   "Jumbo___Bebida Fanta Pomelo 1.5 L": {
    "tienda": "Jumbo",
    "nombre": "Bebida Fanta Pomelo 1.5 L",
-   "min": 2290,
+   "min": 1450,
    "max": 2290,
-   "avg": 2290,
-   "cur": 2290,
+   "avg": 1870,
+   "cur": 1450,
    "isMin": true,
-   "diff": 0.0,
-   "obsCount": 1,
+   "diff": -22.5,
+   "obsCount": 2,
    "pts": [
     [
      "2026-07-14",
      2290
+    ],
+    [
+     "2026-12-16",
+     1450
     ]
    ]
   },
@@ -72360,11 +72388,11 @@
    "nombre": "Cristal Cerveza Pack cerveza cristal lata 12 un de 350 cc",
    "min": 6490,
    "max": 7490,
-   "avg": 7096,
+   "avg": 7106,
    "cur": 7490,
    "isMin": false,
-   "diff": 5.6,
-   "obsCount": 36,
+   "diff": 5.4,
+   "obsCount": 37,
    "pts": [
     [
      "2026-08-06",
@@ -72508,6 +72536,10 @@
     ],
     [
      "2026-12-14",
+     7490
+    ],
+    [
+     "2026-12-16",
      7490
     ]
    ]
@@ -72854,11 +72886,11 @@
    "nombre": "Stella Artois Pack cerveza stella artois lata 12 un de 354 cc",
    "min": 7490,
    "max": 7990,
-   "avg": 7942,
-   "cur": 7990,
-   "isMin": false,
-   "diff": 0.6,
-   "obsCount": 63,
+   "avg": 7935,
+   "cur": 7490,
+   "isMin": true,
+   "diff": -5.6,
+   "obsCount": 64,
    "pts": [
     [
      "2026-08-13",
@@ -73111,6 +73143,10 @@
     [
      "2026-12-06",
      7990
+    ],
+    [
+     "2026-12-16",
+     7490
     ]
    ]
   },
@@ -75875,10 +75911,10 @@
    "nombre": "Cristal Cerveza cristal botella 24 un de 355 cc",
    "min": 11990,
    "max": 17550,
-   "avg": 12413,
-   "cur": 12380,
-   "isMin": false,
-   "diff": -0.3,
+   "avg": 12409,
+   "cur": 11990,
+   "isMin": true,
+   "diff": -3.4,
    "obsCount": 90,
    "pts": [
     [
@@ -76239,7 +76275,7 @@
     ],
     [
      "2026-12-16",
-     12380
+     11990
     ]
    ]
   },
@@ -96813,10 +96849,10 @@
    "nombre": "Watts Néctar watt's tutti arándano botella 1.5 l",
    "min": 1390,
    "max": 3290,
-   "avg": 2882,
-   "cur": 3090,
+   "avg": 2881,
+   "cur": 3000,
    "isMin": false,
-   "diff": 7.2,
+   "diff": 4.1,
    "obsCount": 90,
    "pts": [
     [
@@ -97177,7 +97213,7 @@
     ],
     [
      "2026-12-16",
-     3090
+     3000
     ]
    ]
   },
@@ -100835,11 +100871,11 @@
    "nombre": "Corona Cerveza corona extra lata 6 un de 473 cc",
    "min": 6190,
    "max": 6790,
-   "avg": 6540,
+   "avg": 6538,
    "cur": 6490,
    "isMin": false,
-   "diff": -0.8,
-   "obsCount": 24,
+   "diff": -0.7,
+   "obsCount": 25,
    "pts": [
     [
      "2026-09-21",
@@ -100935,6 +100971,10 @@
     ],
     [
      "2026-12-14",
+     6490
+    ],
+    [
+     "2026-12-16",
      6490
     ]
    ]
@@ -103193,10 +103233,10 @@
    "nombre": "Kantal Gin kantal frutos rojos botella 750 cc",
    "min": 11990,
    "max": 12590,
-   "avg": 12440,
-   "cur": 12590,
+   "avg": 12417,
+   "cur": 12090,
    "isMin": false,
-   "diff": 1.2,
+   "diff": -2.6,
    "obsCount": 22,
    "pts": [
     [
@@ -103285,7 +103325,7 @@
     ],
     [
      "2026-12-16",
-     12590
+     12090
     ]
    ]
   },
@@ -119407,12 +119447,12 @@
   "Jumbo___Pack Whisky Chivas Regal 12 Años 40° 4.5 L + Estuche": {
    "tienda": "Jumbo",
    "nombre": "Pack Whisky Chivas Regal 12 Años 40° 4.5 L + Estuche",
-   "min": 139990,
+   "min": 118990,
    "max": 139990,
-   "avg": 139990,
-   "cur": 139990,
+   "avg": 138990,
+   "cur": 118990,
    "isMin": true,
-   "diff": 0.0,
+   "diff": -14.4,
    "obsCount": 21,
    "pts": [
     [
@@ -119497,7 +119537,7 @@
     ],
     [
      "2026-12-16",
-     139990
+     118990
     ]
    ]
   },
@@ -121637,7 +121677,7 @@
    "avg": 14990,
    "cur": 14990,
    "isMin": true,
-   "diff": 0,
+   "diff": 0.0,
    "obsCount": 1,
    "pts": [
     [
@@ -121654,12 +121694,63 @@
    "avg": 1400,
    "cur": 1400,
    "isMin": true,
-   "diff": 0,
+   "diff": 0.0,
    "obsCount": 1,
    "pts": [
     [
      "2026-12-16",
      1400
+    ]
+   ]
+  },
+  "Liquidos___Cerveza Patagonia Hoppy Lager lata 470 CC x24": {
+   "tienda": "Liquidos",
+   "nombre": "Cerveza Patagonia Hoppy Lager lata 470 CC x24",
+   "min": 28470,
+   "max": 28470,
+   "avg": 28470,
+   "cur": 28470,
+   "isMin": true,
+   "diff": 0,
+   "obsCount": 1,
+   "pts": [
+    [
+     "2026-12-16",
+     28470
+    ]
+   ]
+  },
+  "Liquidos___Cerveza Kunstmann Valdivia Pale Lager botella 330 CC x24": {
+   "tienda": "Liquidos",
+   "nombre": "Cerveza Kunstmann Valdivia Pale Lager botella 330 CC x24",
+   "min": 25200,
+   "max": 25200,
+   "avg": 25200,
+   "cur": 25200,
+   "isMin": true,
+   "diff": 0,
+   "obsCount": 1,
+   "pts": [
+    [
+     "2026-12-16",
+     25200
+    ]
+   ]
+  },
+  "Liquidos___Cerveza Baltica Lager Lata 473cc x24": {
+   "tienda": "Liquidos",
+   "nombre": "Cerveza Baltica Lager Lata 473cc x24",
+   "min": 16550,
+   "max": 16550,
+   "avg": 16550,
+   "cur": 16550,
+   "isMin": true,
+   "diff": 0,
+   "obsCount": 1,
+   "pts": [
+    [
+     "2026-12-16",
+     16550
     ]
    ]
   }
