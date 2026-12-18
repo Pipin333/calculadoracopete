@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-17T10:58:14Z",
+  "timestamp": "2026-12-18T10:29:03Z",
   "categorias": {
     "cerveza": {
       "nombre": "Cerveza",
@@ -216,13 +216,13 @@
   "productos": [
     {
       "categoria": "cerveza",
-      "nombre": "Cerveza Kross Odissea Amber Ale 5.2° Lata 470 cc",
+      "nombre": "Cerveza Austral Patagonia Hoppy Lager 4.8° 470 cc",
       "tienda": "Jumbo",
-      "precio": 1000,
+      "precio": 1450,
       "unidades": 1,
       "volumenMlUnidad": 470,
       "gama": "sobrado",
-      "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/329242-250-250/Cerveza-Kross-Odissea-Amber-Ale-52%C2%B0-Lata-470-cc.jpg?v=638776431606500000",
+      "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/646116-250-250/Cerveza-Austral-Patagonia-Hoppy-Lager-48%C2%B0-470-cc.jpg?v=639152445286530000",
       "id": 1
     },
     {
@@ -491,13 +491,13 @@
     },
     {
       "categoria": "piscola",
-      "nombre": "Pisco 3R Transparente 40° 1 L",
+      "nombre": "Pisco Artesanos del Cochiguaz Especial 35° 1 L",
       "tienda": "Jumbo",
-      "precio": 7290,
+      "precio": 4690,
       "unidades": 1,
       "volumenMlUnidad": 1000,
-      "gama": "sobrado",
-      "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/317176-250-250/Pisco-3R-Transparente-40%C2%B0-1-L.jpg?v=638776410916300000",
+      "gama": "normal",
+      "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/302671-250-250/Pisco-Artesanos-del-Cochiguaz-Especial-35%C2%B0-1-L.jpg?v=638776376244000000",
       "id": 26
     },
     {
@@ -799,25 +799,14 @@
     },
     {
       "categoria": "cola",
-      "nombre": "Bebida Coca-Cola Zero 2 L",
+      "nombre": "Bebida Coca-Cola Original 2 L",
       "tienda": "Jumbo",
       "precio": 2590,
       "unidades": 1,
       "volumenMlUnidad": 2000,
       "gama": "neutral",
-      "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/672911-250-250/Bebida-Coca-Cola-Zero-2-L.jpg?v=639237058896330000",
+      "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/672599-250-250/Bebida-Coca-Cola-Original-2-L.jpg?v=639237058144370000",
       "id": 54
-    },
-    {
-      "categoria": "cola",
-      "nombre": "Bebida Pepsi Zero 3 L",
-      "tienda": "Jumbo",
-      "precio": 2490,
-      "unidades": 1,
-      "volumenMlUnidad": 3000,
-      "gama": "neutral",
-      "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/429117-250-250/Bebida-Pepsi-Zero-3-L.jpg?v=638812786652170000",
-      "id": 55
     },
     {
       "categoria": "combos",
@@ -828,6 +817,17 @@
       "volumenMlUnidad": 3000,
       "gama": "normal",
       "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/544900-250-250/Pack-3-un-Bebidas-Coca-Cola-Zero---Sprite-3-L.jpg?v=638995851241930000",
+      "id": 55
+    },
+    {
+      "categoria": "cola",
+      "nombre": "Bebida Pepsi Zero 3 L",
+      "tienda": "Jumbo",
+      "precio": 2490,
+      "unidades": 1,
+      "volumenMlUnidad": 3000,
+      "gama": "neutral",
+      "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/429117-250-250/Bebida-Pepsi-Zero-3-L.jpg?v=638812786652170000",
       "id": 56
     },
     {
@@ -1342,7 +1342,7 @@
       "categoria": "vodka",
       "nombre": "Ustinov Vodka ustinov original botella 700 cc",
       "tienda": "Unimarc",
-      "precio": 4950,
+      "precio": 4890,
       "unidades": 1,
       "volumenMlUnidad": 700,
       "gama": "rata",
@@ -1362,7 +1362,7 @@
       "categoria": "vodka",
       "nombre": "Eristoff Vodka eristoff original botella 950 cc",
       "tienda": "Unimarc",
-      "precio": 7690,
+      "precio": 7790,
       "unidades": 1,
       "volumenMlUnidad": 950,
       "gama": "rata",
@@ -1432,7 +1432,7 @@
       "categoria": "gin",
       "nombre": "Brighton Gin brighton pink botella 700 cc",
       "tienda": "Unimarc",
-      "precio": 12250,
+      "precio": 12150,
       "unidades": 1,
       "volumenMlUnidad": 700,
       "gama": "rata",
