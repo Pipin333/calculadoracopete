@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-24T11:21:34Z",
+  "timestamp": "2026-12-25T11:31:09Z",
   "categorias": {
     "cerveza": {
       "nombre": "Cerveza",
@@ -238,17 +238,6 @@
     },
     {
       "categoria": "cerveza",
-      "nombre": "Pack 18 un. Cerveza Royal Guard Premium Lager 5.0° 355 cc",
-      "tienda": "Jumbo",
-      "precio": 9990,
-      "unidades": 18,
-      "volumenMlUnidad": 355,
-      "gama": "normal",
-      "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/636741-250-250/Pack-18-un-Cerveza-Royal-Guard-Premium-Lager-50%C2%B0-355-cc.jpg?v=639259741906970000",
-      "id": 3
-    },
-    {
-      "categoria": "cerveza",
       "nombre": "Pack 4 un. Cerveza Asahi Lager 5.0° 330 cc",
       "tienda": "Jumbo",
       "precio": 4290,
@@ -256,7 +245,7 @@
       "volumenMlUnidad": 330,
       "gama": "normal",
       "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/310912-250-250/Pack-4-un-Cerveza-Asahi-Lager-50%C2%B0-330-cc.jpg?v=638776392502870000",
-      "id": 4
+      "id": 3
     },
     {
       "categoria": "cerveza",
@@ -267,7 +256,7 @@
       "volumenMlUnidad": 330,
       "gama": "normal",
       "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/643730-250-250/Pack-18-un-Cerveza-Sol-Lager-45%C2%B0-330-cc.jpg?v=639150554156500000",
-      "id": 5
+      "id": 4
     },
     {
       "categoria": "cerveza",
@@ -278,7 +267,7 @@
       "volumenMlUnidad": 330,
       "gama": "normal",
       "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/320505-250-250/Pack-24-un-Cerveza-Stella-Artois-Lager-52%C2%B0-330-cc.jpg?v=638776420653930000",
-      "id": 6
+      "id": 5
     },
     {
       "categoria": "cerveza",
@@ -289,18 +278,7 @@
       "volumenMlUnidad": 490,
       "gama": "normal",
       "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/319177-250-250/Cerveza-Singha-Lager-5%C2%B0-lata-490-cc.jpg?v=638776416882400000",
-      "id": 7
-    },
-    {
-      "categoria": "cerveza",
-      "nombre": "Pack 24 un. Cerveza Coors Lager 5.0° 355 cc",
-      "tienda": "Jumbo",
-      "precio": 12990,
-      "unidades": 24,
-      "volumenMlUnidad": 355,
-      "gama": "normal",
-      "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/648782-250-250/Pack-24-un-Cerveza-Coors-Lager-50%C2%B0-355-cc.jpg?v=639156687205170000",
-      "id": 8
+      "id": 6
     },
     {
       "categoria": "cerveza",
@@ -311,6 +289,28 @@
       "volumenMlUnidad": 330,
       "gama": "normal",
       "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/612681-250-250/Cerveza-Duff-Lager-50%C2%B0-Lata-330-cc.jpg?v=639111775345800000",
+      "id": 7
+    },
+    {
+      "categoria": "cerveza",
+      "nombre": "Pack 18 un. Cerveza Royal Guard Premium Lager 5.0° 355 cc",
+      "tienda": "Jumbo",
+      "precio": 9990,
+      "unidades": 18,
+      "volumenMlUnidad": 355,
+      "gama": "normal",
+      "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/636741-250-250/Pack-18-un-Cerveza-Royal-Guard-Premium-Lager-50%C2%B0-355-cc.jpg?v=639259741906970000",
+      "id": 8
+    },
+    {
+      "categoria": "cerveza",
+      "nombre": "Pack 24 un. Cerveza Coors Lager 5.0° 355 cc",
+      "tienda": "Jumbo",
+      "precio": 14990,
+      "unidades": 24,
+      "volumenMlUnidad": 355,
+      "gama": "normal",
+      "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/648782-250-250/Pack-24-un-Cerveza-Coors-Lager-50%C2%B0-355-cc.jpg?v=639156687205170000",
       "id": 9
     },
     {
@@ -348,6 +348,17 @@
     },
     {
       "categoria": "cerveza",
+      "nombre": "Cerveza Leyendas de Origen Trauco Amber Lager 5.5° 473 cc",
+      "tienda": "Jumbo",
+      "precio": 1000,
+      "unidades": 1,
+      "volumenMlUnidad": 473,
+      "gama": "normal",
+      "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/571261-250-250/Cerveza-Leyendas-de-Origen-Trauco-Amber-Lager-55%C2%B0-473-cc.jpg?v=639050412301030000",
+      "id": 13
+    },
+    {
+      "categoria": "cerveza",
       "nombre": "Cerveza Budweiser Lager 5.0° 710 cc",
       "tienda": "Jumbo",
       "precio": 1650,
@@ -355,7 +366,7 @@
       "volumenMlUnidad": 710,
       "gama": "normal",
       "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/675477-250-250/Cerveza-Budweiser-Lager-50%C2%B0-710-cc.jpg?v=639238948614000000",
-      "id": 13
+      "id": 14
     },
     {
       "categoria": "cerveza",
@@ -366,7 +377,7 @@
       "volumenMlUnidad": 470,
       "gama": "rata",
       "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/636748-250-250/Pack-6-un-Cerveza-Escudo-Lager-55%C2%B0-470-cc.jpg?v=639137766617000000",
-      "id": 14
+      "id": 15
     },
     {
       "categoria": "cerveza",
@@ -377,17 +388,6 @@
       "volumenMlUnidad": 250,
       "gama": "normal",
       "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/310592-250-250/Pack-10-un-Cerveza-Royal-Dutch-Premium-Lager-50%C2%B0-250-cc.jpg?v=638776391866400000",
-      "id": 15
-    },
-    {
-      "categoria": "cerveza",
-      "nombre": "Cerveza Leyendas de Origen Trauco Amber Lager 5.5° 473 cc",
-      "tienda": "Jumbo",
-      "precio": 1000,
-      "unidades": 1,
-      "volumenMlUnidad": 473,
-      "gama": "normal",
-      "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/571261-250-250/Cerveza-Leyendas-de-Origen-Trauco-Amber-Lager-55%C2%B0-473-cc.jpg?v=639050412301030000",
       "id": 16
     },
     {
@@ -425,13 +425,13 @@
     },
     {
       "categoria": "cerveza",
-      "nombre": "Pack 6 un. Cerveza Báltica Dry Lager 5.8° 473 cc",
+      "nombre": "Pack 6 un. Cerveza Becker Lager 4.5° 473 cc",
       "tienda": "Jumbo",
-      "precio": 3450,
+      "precio": 4390,
       "unidades": 6,
       "volumenMlUnidad": 473,
-      "gama": "normal",
-      "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/311794-250-250/Pack-6-un-Cerveza-Baltica-Dry-Lager-58%C2%B0-473-cc.jpg?v=638776394660670000",
+      "gama": "rata",
+      "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/671692-250-250/Pack-6-un-Cerveza-Becker-Lager-45%C2%B0-473-cc.jpg?v=639237056351600000",
       "id": 20
     },
     {
@@ -634,17 +634,6 @@
     },
     {
       "categoria": "whiskey",
-      "nombre": "Whisky Ballantine's Wild Sabor Cereza 30° 700 cc",
-      "tienda": "Jumbo",
-      "precio": 10590,
-      "unidades": 1,
-      "volumenMlUnidad": 700,
-      "gama": "normal",
-      "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/319456-250-250/Whisky-Ballantine-s-Wild-Sabor-Cereza-30%C2%B0-700-cc.jpg?v=638776417564800000",
-      "id": 39
-    },
-    {
-      "categoria": "whiskey",
       "nombre": "Whisky Blenders Pride 40° 1 L",
       "tienda": "Jumbo",
       "precio": 7690,
@@ -652,17 +641,28 @@
       "volumenMlUnidad": 1000,
       "gama": "rata",
       "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/308954-250-250/Whisky-Blenders-Pride-40%C2%B0-1-L.jpg?v=638776387837100000",
-      "id": 40
+      "id": 39
     },
     {
       "categoria": "combos",
-      "nombre": "Pack Whisky Chivas Regal 12 Años 40° 4.5 L + Estuche",
+      "nombre": "Pack Whisky Chivas Regal 12 Años 40° 4.5 L + Atril",
       "tienda": "Jumbo",
       "precio": 118990,
       "unidades": 1,
       "volumenMlUnidad": 4500,
       "gama": "normal",
       "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/548926-250-250/Whisky-12-A%C3%B1os-40%C2%B0-45-L.jpg?v=639005480217630000",
+      "id": 40
+    },
+    {
+      "categoria": "whiskey",
+      "nombre": "Whisky Ballantine's Wild Sabor Cereza 30° 700 cc",
+      "tienda": "Jumbo",
+      "precio": 10590,
+      "unidades": 1,
+      "volumenMlUnidad": 700,
+      "gama": "normal",
+      "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/319456-250-250/Whisky-Ballantine-s-Wild-Sabor-Cereza-30%C2%B0-700-cc.jpg?v=638776417564800000",
       "id": 41
     },
     {
@@ -700,13 +700,13 @@
     },
     {
       "categoria": "gin",
-      "nombre": "Gin Gordons Pink 43° 700 cc",
+      "nombre": "Gin Brighton Tangerine 37.5° Botella 700 cc",
       "tienda": "Jumbo",
-      "precio": 11490,
+      "precio": 11190,
       "unidades": 1,
       "volumenMlUnidad": 700,
-      "gama": "normal",
-      "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/501911-250-250/Gin-Gordons-Pink-43%C2%B0-700-cc.jpg?v=638923745095770000",
+      "gama": "rata",
+      "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/420089-250-250/Gin-Brighton-Tangerine-375%C2%B0-Botella-700-cc.jpg?v=638809547210130000",
       "id": 45
     },
     {
@@ -790,7 +790,7 @@
       "categoria": "jaeger",
       "nombre": "Licor Jägermeister 35° 700 cc",
       "tienda": "Jumbo",
-      "precio": 16890,
+      "precio": 13490,
       "unidades": 1,
       "volumenMlUnidad": 700,
       "gama": "normal",
@@ -854,13 +854,13 @@
     },
     {
       "categoria": "combos",
-      "nombre": "Pack Bebida Coca-Cola Zero 3 L + Fanta Sin Azúcar 3 L",
+      "nombre": "Pack Bebida Coca-Cola Zero 3 L + Sprite Zero 3 L",
       "tienda": "Jumbo",
       "precio": 5590,
       "unidades": 1,
       "volumenMlUnidad": 3000,
       "gama": "normal",
-      "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/622508-250-250/Pack-Bebida-Coca-Cola-Zero-3-L---Fanta-Sin-Azucar-3-L.jpg?v=639123169860470000",
+      "imagen": "https://jumbocl.vteximg.com.br/arquivos/ids/648797-250-250/Pack-Bebida-Coca-Cola-Zero-3-L---Sprite-Zero-3-L.jpg?v=639156687280270000",
       "id": 59
     },
     {
@@ -1162,22 +1162,22 @@
     },
     {
       "categoria": "cerveza",
-      "nombre": "Leyendas De Origen Cerveza leyendas de origen trauco lata 473 cc",
-      "tienda": "Unimarc",
-      "precio": 2000,
-      "unidades": 1,
-      "volumenMlUnidad": 473,
-      "gama": "normal",
-      "id": 88
-    },
-    {
-      "categoria": "cerveza",
       "nombre": "Cristal Cerveza Pack cerveza cristal lata 12 un de 350 cc",
       "tienda": "Unimarc",
       "precio": 7490,
       "unidades": 12,
       "volumenMlUnidad": 350,
       "gama": "rata",
+      "id": 88
+    },
+    {
+      "categoria": "cerveza",
+      "nombre": "Leyendas De Origen Cerveza leyendas de origen trauco lata 473 cc",
+      "tienda": "Unimarc",
+      "precio": 2000,
+      "unidades": 1,
+      "volumenMlUnidad": 473,
+      "gama": "normal",
       "id": 89
     },
     {
@@ -1262,21 +1262,21 @@
     },
     {
       "categoria": "cerveza",
+      "nombre": "Austral Pack cerveza austral calafate lata 6 un de 350 cc",
+      "tienda": "Unimarc",
+      "precio": 5990,
+      "unidades": 6,
+      "volumenMlUnidad": 350,
+      "gama": "sobrado",
+      "id": 98
+    },
+    {
+      "categoria": "cerveza",
       "nombre": "Stella Artois Pack cerveza stella artois lata 12 un de 354 cc",
       "tienda": "Unimarc",
       "precio": 7490,
       "unidades": 12,
       "volumenMlUnidad": 354,
-      "gama": "normal",
-      "id": 98
-    },
-    {
-      "categoria": "cerveza",
-      "nombre": "Morenita Pack cerveza morenita lata 6 un de 350 cc",
-      "tienda": "Unimarc",
-      "precio": 4690,
-      "unidades": 6,
-      "volumenMlUnidad": 350,
       "gama": "normal",
       "id": 99
     },
@@ -1412,9 +1412,9 @@
     },
     {
       "categoria": "whiskey",
-      "nombre": "Blenders Pride Whisky blenders pride botella 1 l",
+      "nombre": "Sandy Mac Whisky sandy mac 1 l",
       "tienda": "Unimarc",
-      "precio": 7490,
+      "precio": 12690,
       "unidades": 1,
       "volumenMlUnidad": 1000,
       "gama": "rata",
@@ -1552,9 +1552,9 @@
     },
     {
       "categoria": "combos",
-      "nombre": "Sin Marca Promo mistral 2 un 750cc + pepsi zero 3l",
+      "nombre": "Sin Marca Promo mistral 2 un 750cc + pepsi 3l",
       "tienda": "Unimarc",
-      "precio": 17940,
+      "precio": 13210,
       "unidades": 2,
       "volumenMlUnidad": 750,
       "gama": "normal",
