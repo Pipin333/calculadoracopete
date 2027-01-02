@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T12:18:18Z",
+  "timestamp": "2027-01-02T11:16:15Z",
   "total": 304,
   "items": [
     {
@@ -96,7 +96,7 @@
       "name": "Pack Pisco Bou Legado 40° Roble 750 cc + Copa",
       "store": "Jumbo",
       "category": "combos",
-      "price": 15393,
+      "price": 14693,
       "flag_type": "MARKETPLACE_FALSE_POSITIVE",
       "reason": "Falso positivo de marketplace aprendido (Keyword 'copa')",
       "action": "REQUIERE_REVISION"
@@ -105,7 +105,7 @@
       "name": "Pack Pisco Mistral Nobel Cristalino 40° 750 cc + Copa",
       "store": "Jumbo",
       "category": "combos",
-      "price": 11543,
+      "price": 11193,
       "flag_type": "MARKETPLACE_FALSE_POSITIVE",
       "reason": "Falso positivo de marketplace aprendido (Keyword 'copa')",
       "action": "REQUIERE_REVISION"
@@ -114,7 +114,7 @@
       "name": "Pack Pisco Mistral Nobel Apple 35° 750 cc + Copa",
       "store": "Jumbo",
       "category": "combos",
-      "price": 11543,
+      "price": 10843,
       "flag_type": "MARKETPLACE_FALSE_POSITIVE",
       "reason": "Falso positivo de marketplace aprendido (Keyword 'copa')",
       "action": "REQUIERE_REVISION"
@@ -159,7 +159,7 @@
       "name": "Ron Pampero Blanco 37.5° 700 cc",
       "store": "Jumbo",
       "category": "ron",
-      "price": 13790,
+      "price": 12990,
       "flag_type": "MARKETPLACE_FALSE_POSITIVE",
       "reason": "Falso positivo de marketplace aprendido (Keyword 'blanco')",
       "action": "RECHAZADO_AUTOMATICAMENTE"
@@ -168,7 +168,7 @@
       "name": "Vodka Absolut y Sprite Lata 5° 269 cc",
       "store": "Jumbo",
       "category": "vodka",
-      "price": 1950,
+      "price": 1890,
       "flag_type": "RTD_PARENT_BRAND",
       "reason": "Posible RTD / Pre-mezcla de marca padre ('absolut' con 'sprite')",
       "action": "RECHAZADO_AUTOMATICAMENTE"
@@ -213,7 +213,7 @@
       "name": "Cóctel Vodka Spirit Passion 5.5° 275 cc",
       "store": "Jumbo",
       "category": "vodka",
-      "price": 1920,
+      "price": 1890,
       "flag_type": "MARKETPLACE_FALSE_POSITIVE",
       "reason": "Falso positivo de marketplace aprendido (Keyword 'spirit')",
       "action": "RECHAZADO_AUTOMATICAMENTE"
@@ -321,9 +321,9 @@
       "name": "Cerveza Oettinger Weissbier 4.9° 500 cc",
       "store": "Jumbo",
       "category": "jaeger",
-      "price": 1390,
+      "price": 990,
       "flag_type": "PRICE_ANOMALOUS_LOW",
-      "reason": "Precio sospechosamente bajo para destilado ($1390)",
+      "reason": "Precio sospechosamente bajo para destilado ($990)",
       "action": "REQUIERE_REVISION"
     },
     {
@@ -411,7 +411,7 @@
       "name": "Cuaderno Clásico Redbull Racing 7 mm 100 Hojas Torre",
       "store": "Jumbo",
       "category": "redbull",
-      "price": 2490,
+      "price": 2590,
       "flag_type": "MERCHANDISE_FALSE_POSITIVE",
       "reason": "Artículo no bebestible/merchandise detectado ('cuaderno')",
       "action": "RECHAZADO_AUTOMATICAMENTE"
@@ -420,7 +420,7 @@
       "name": "Cuaderno Top Redbull Racing 7 mm 150 Hojas Torre",
       "store": "Jumbo",
       "category": "redbull",
-      "price": 6190,
+      "price": 5690,
       "flag_type": "MERCHANDISE_FALSE_POSITIVE",
       "reason": "Artículo no bebestible/merchandise detectado ('cuaderno')",
       "action": "RECHAZADO_AUTOMATICAMENTE"
@@ -501,7 +501,7 @@
       "name": "Agua Tónica 355 cc",
       "store": "Jumbo",
       "category": "tonica",
-      "price": 1890,
+      "price": 1790,
       "flag_type": "MARKETPLACE_FALSE_POSITIVE",
       "reason": "Falso positivo de marketplace aprendido (Keyword 'agua')",
       "action": "RECHAZADO_AUTOMATICAMENTE"
@@ -546,7 +546,7 @@
       "name": "Bebida Agua Tónica 200 ml",
       "store": "Jumbo",
       "category": "tonica",
-      "price": 2130,
+      "price": 1990,
       "flag_type": "MARKETPLACE_FALSE_POSITIVE",
       "reason": "Falso positivo de marketplace aprendido (Keyword 'agua')",
       "action": "RECHAZADO_AUTOMATICAMENTE"
@@ -663,7 +663,7 @@
       "name": "Pack 6 un. Jugo Watt's 100% Fruta Natural Naranja Manzana 200 ml",
       "store": "Jumbo",
       "category": "jugo_watts",
-      "price": 4090,
+      "price": 3890,
       "flag_type": "MARKETPLACE_FALSE_POSITIVE",
       "reason": "Falso positivo de marketplace aprendido (Keyword 'naranja')",
       "action": "RECHAZADO_AUTOMATICAMENTE"
@@ -723,21 +723,21 @@
       "action": "RECHAZADO_AUTOMATICAMENTE"
     },
     {
-      "name": "Pack 6 un. Néctar Watt's Light Piña 200 cc",
-      "store": "Jumbo",
-      "category": "jugo_watts",
-      "price": 2290,
-      "flag_type": "MARKETPLACE_FALSE_POSITIVE",
-      "reason": "Falso positivo de marketplace aprendido (Keyword 'piña')",
-      "action": "RECHAZADO_AUTOMATICAMENTE"
-    },
-    {
       "name": "Néctar Watt's Tutti Frutilla 300 cc",
       "store": "Jumbo",
       "category": "jugo_watts",
       "price": 950,
       "flag_type": "MARKETPLACE_FALSE_POSITIVE",
       "reason": "Falso positivo de marketplace aprendido (Keyword 'frutilla')",
+      "action": "RECHAZADO_AUTOMATICAMENTE"
+    },
+    {
+      "name": "Pack 6 un. Néctar Watt's Light Piña 200 cc",
+      "store": "Jumbo",
+      "category": "jugo_watts",
+      "price": 2290,
+      "flag_type": "MARKETPLACE_FALSE_POSITIVE",
+      "reason": "Falso positivo de marketplace aprendido (Keyword 'piña')",
       "action": "RECHAZADO_AUTOMATICAMENTE"
     },
     {
@@ -786,21 +786,21 @@
       "action": "RECHAZADO_AUTOMATICAMENTE"
     },
     {
-      "name": "Néctar Watt's Tuttifrutilla 200 ml",
-      "store": "Jumbo",
-      "category": "jugo_watts",
-      "price": 2290,
-      "flag_type": "MARKETPLACE_FALSE_POSITIVE",
-      "reason": "Falso positivo de marketplace aprendido (Keyword 'frutilla')",
-      "action": "RECHAZADO_AUTOMATICAMENTE"
-    },
-    {
       "name": "Jugo Fresco Watt's Naranja 1.6 L",
       "store": "Jumbo",
       "category": "jugo_watts",
       "price": 6960,
       "flag_type": "MARKETPLACE_FALSE_POSITIVE",
       "reason": "Falso positivo de marketplace aprendido (Keyword 'naranja')",
+      "action": "RECHAZADO_AUTOMATICAMENTE"
+    },
+    {
+      "name": "Néctar Watt's Tuttifrutilla 200 ml",
+      "store": "Jumbo",
+      "category": "jugo_watts",
+      "price": 2290,
+      "flag_type": "MARKETPLACE_FALSE_POSITIVE",
+      "reason": "Falso positivo de marketplace aprendido (Keyword 'frutilla')",
       "action": "RECHAZADO_AUTOMATICAMENTE"
     },
     {
@@ -1056,21 +1056,21 @@
       "action": "RECHAZADO_AUTOMATICAMENTE"
     },
     {
-      "name": "Cristal Cerveza  Cerveza cristal cero radler sin alcohol lata 6 un de 350 cc",
-      "store": "Unimarc",
-      "category": "cerveza",
-      "price": 4290,
-      "flag_type": "MARKETPLACE_FALSE_POSITIVE",
-      "reason": "Falso positivo de marketplace aprendido (Keyword 'alcohol')",
-      "action": "RECHAZADO_AUTOMATICAMENTE"
-    },
-    {
       "name": "Stones  Cerveza stones berries lata 470 cc",
       "store": "Unimarc",
       "category": "cerveza",
       "price": 1000,
       "flag_type": "MARKETPLACE_FALSE_POSITIVE",
       "reason": "Falso positivo de marketplace aprendido (Keyword 'stones')",
+      "action": "RECHAZADO_AUTOMATICAMENTE"
+    },
+    {
+      "name": "Cristal Cerveza  Cerveza cristal cero radler sin alcohol lata 6 un de 350 cc",
+      "store": "Unimarc",
+      "category": "cerveza",
+      "price": 4290,
+      "flag_type": "MARKETPLACE_FALSE_POSITIVE",
+      "reason": "Falso positivo de marketplace aprendido (Keyword 'alcohol')",
       "action": "RECHAZADO_AUTOMATICAMENTE"
     },
     {
